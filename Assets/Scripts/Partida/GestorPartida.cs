@@ -1,8 +1,27 @@
 using UnityEngine;
+using System.Collections.Generic;
+using System.Globalization;
 
-// Controla el ciclo de partida/episodio. De momento (Parte A) solo sabe REINICIAR:
-// vaciar el mundo (tropas y edificios construidos) y restaurar el estado de las bases.
-// En la Parte B lo conectaremos al final de partida y al re-arranque de las IAs.
+// ============================================================================
+// GESTOR DE PARTIDA
+// Controla el ciclo de una partida (un área): cuándo termina, quién gana y el
+// reinicio. Desde la arena admite de 2 a 4 bandos:
+//
+//   - Un bando queda ELIMINADO cuando cae su castillo o cuando se arruina
+//     (sin recursos, recolectores ni ejército; lo detecta su EntornoRL).
+//   - La partida termina cuando solo queda un bando en pie (gana ese) o cuando
+//     se agota el tiempo (empate entre los supervivientes).
+//   - En un todos contra todos, los bandos eliminados se retiran del mapa y la
+//     partida sigue entre los demás; se anota el orden de caída.
+//
+// Con agentes de aprendizaje, el gestor cierra el episodio de TODOS a la vez
+// (cada uno cobra su recompensa final) y reinicia el área una sola vez. Antes
+// lo hacía el propio agente, lo que con dos agentes reiniciaba la partida
+// antes de que el segundo viera el final.
+//
+// Cada final de partida deja una línea "ARENA | ..." en el registro y, si se
+// ha configurado, una fila en el CSV de resultados (ConfigArena).
+// ============================================================================
 public class GestorPartida : MonoBehaviour
 {
     public static GestorPartida Instancia;
@@ -21,33 +40,35 @@ public class GestorPartida : MonoBehaviour
     // empate y se reinicia. Es imprescindible al entrenar: un agente que aún no
     // sabe atacar dejaría el episodio colgado indefinidamente.
     public bool limitarDuracion = true;
-    public float segundosMaximosPartida = 420f; // 7 minutos de tiempo de juego
+    public float segundosMaximosPartida = 420f; // se sobrescribe en el Inspector (600 en v9)
 
     [Header("Pruebas")]
     public KeyCode teclaReinicio = KeyCode.R; // Para disparar el reinicio a mano y comprobarlo
 
-    private int episodios = 0; // Cuántas partidas se han jugado (útil luego para el entrenamiento)
+    private int episodios = 0; // Partidas jugadas en esta área
     private float tiempoPartida = 0f;
 
-    // ---- Resultado de la partida, a la espera de que alguien lo recoja ----
-    // Sin esto, al caer un castillo se reiniciaba en el MISMO frame y el agente
-    // nunca llegaba a ver el final: se perdía la recompensa de victoria/derrota,
-    // que es la señal más importante del aprendizaje.
+    // ---- Resultado de la partida ----
+    // Se mantiene anotado hasta el reinicio, para que los agentes lo lean al
+    // calcular su recompensa final y sus estadísticas.
     public bool ResultadoPendiente { get; private set; }
-    public int EquipoDerrotado { get; private set; } = -1; // -1 = empate
+    public int Ganador { get; private set; } = -1;          // -1 = empate (o sin resolver)
+    public int EquipoDerrotado { get; private set; } = -1;  // último eliminado (compatibilidad)
 
-    // Marca el resultado como ya recogido (lo llama el entorno al reiniciar)
-    public void ConsumirResultado()
+    // Bandos eliminados en esta partida, en orden de caída
+    public struct Eliminacion
     {
-        ResultadoPendiente = false;
-        EquipoDerrotado = -1;
+        public int equipo;
+        public float tiempo;
+        public string motivo; // "castillo" o "ruina"
     }
+    private readonly List<Eliminacion> eliminados = new List<Eliminacion>();
+    public IReadOnlyList<Eliminacion> Eliminados() { return eliminados; }
 
-    // ¿Hay un agente de aprendizaje gobernando esta partida?
-    bool HayAgente()
+    public bool EstaEliminado(int equipo)
     {
-        AreaPartida area = MiArea();
-        return area != null && area.Entorno() != null;
+        foreach (Eliminacion e in eliminados) if (e.equipo == equipo) return true;
+        return false;
     }
 
     // TRUE mientras se está reiniciando. Las tropas destruidas durante el reinicio
@@ -55,12 +76,23 @@ public class GestorPartida : MonoBehaviour
     // inicial (Destroy() de Unity se resuelve al final del frame, no al instante).
     public bool EstaReiniciando { get; private set; }
 
+    // Evita reiniciar dos veces en el mismo fotograma cuando varios agentes
+    // piden a la vez un reinicio externo (el reset inicial de Python, p. ej.)
+    private int fotogramaUltimoReinicio = -1;
+
     // Área (partida) que gestiona este objeto
     private AreaPartida miArea;
     public AreaPartida MiArea()
     {
         if (miArea == null) miArea = AreaPartida.Resolver(this);
         return miArea;
+    }
+
+    // ¿Hay agentes de aprendizaje gobernando esta partida?
+    bool HayAgentes()
+    {
+        AreaPartida area = MiArea();
+        return area != null && area.Agentes().Count > 0;
     }
 
     void Awake()
@@ -74,15 +106,20 @@ public class GestorPartida : MonoBehaviour
         // Si no nos han asignado contenedor, usamos el del área (y si el área
         // tampoco tiene, ella acabará heredando el nuestro: siempre uno común).
         if (contenedorDinamico == null && area != null) contenedorDinamico = area.contenedorDinamico;
+
+        // Si juega una persona, al terminar se muestra el cartel de victoria o
+        // derrota en lugar de reiniciar la partida en el acto
+        if (ConfigArena.HayJugador) modoEntrenamiento = false;
     }
 
     void Update()
     {
-        // Atajo de desarrollo: pulsar R reinicia la partida (lo quitaremos en la Parte B)
-        // La tecla solo actúa sobre el área que estamos viendo
+        // Atajo de desarrollo: pulsar R reinicia la partida del área visible
         if (Input.GetKeyDown(teclaReinicio) && MiArea() != null && MiArea().esAreaVisible)
         {
             ReiniciarPartida();
+            // Los agentes rehacen su punto de partida (sin cerrar su episodio)
+            foreach (AgenteRTS a in MiArea().Agentes()) a.EmpezarPartida();
         }
 
         VigilarDuracion();
@@ -91,7 +128,7 @@ public class GestorPartida : MonoBehaviour
     // Si la partida se eterniza (nadie ataca, ambos atascados), se corta en empate.
     void VigilarDuracion()
     {
-        if (!limitarDuracion) return;
+        if (!limitarDuracion || ResultadoPendiente) return;
         if (Time.timeScale == 0f) return; // partida ya terminada y pausada
 
         tiempoPartida += Time.deltaTime;
@@ -99,48 +136,87 @@ public class GestorPartida : MonoBehaviour
         if (tiempoPartida >= segundosMaximosPartida)
         {
             Debug.LogWarning($"GestorPartida: tiempo agotado ({segundosMaximosPartida}s). EMPATE.");
-            tiempoPartida = 0f;
-
-            // Empate: nadie derrotado. Si hay agente, que lo observe él.
-            if (!ResultadoPendiente)
-            {
-                ResultadoPendiente = true;
-                EquipoDerrotado = -1;
-            }
-            if (HayAgente()) return;
-
-            if (modoEntrenamiento)
-            {
-                ReiniciarPartida();
-            }
-            else if (MiArea() != null && MiArea().esAreaVisible)
-            {
-                GameManager gm = FindObjectOfType<GameManager>();
-                if (gm != null) gm.TerminarPartidaPorTiempo();
-            }
-            else
-            {
-                ReiniciarPartida(); // áreas de fondo: siempre reinician solas
-            }
+            Resolver(-1);
         }
     }
 
-    // Fin de partida de ESTA área. Lo llama la base al ser destruida.
+    // ========================================================================
+    // ELIMINACIÓN Y FINAL
+    // ========================================================================
+
+    // Lo llama la base al caer. Se mantiene el nombre de siempre.
     public void TerminarPartida(int equipoDerrotado)
     {
-        if (ResultadoPendiente) return; // ya estaba resuelta
+        EliminarEquipo(equipoDerrotado, "castillo");
+    }
+
+    // Un bando queda fuera de la partida (castillo caído o ruina)
+    public void EliminarEquipo(int equipo, string motivo)
+    {
+        if (ResultadoPendiente || EstaEliminado(equipo)) return;
 
         AreaPartida area = MiArea();
+        BaseMilitar baseEquipo = (area != null) ? area.BaseDeEquipo(equipo) : null;
+        if (baseEquipo != null) baseEquipo.Eliminada = true;
 
-        // Dejamos anotado el resultado SIEMPRE, antes de hacer nada más
+        eliminados.Add(new Eliminacion { equipo = equipo, tiempo = tiempoPartida, motivo = motivo });
+        EquipoDerrotado = equipo;
+
+        string prefijo = (area != null) ? $"[A{area.idArea}] " : "";
+        Debug.Log($"{prefijo}ARENA eliminado equipo {equipo} ({ConfigArena.Etiqueta(equipo)}) por {motivo} a los {tiempoPartida:F1}s");
+
+        // ¿Cuántos bandos siguen en pie?
+        List<BaseMilitar> vivas = (area != null) ? area.BasesVivas() : new List<BaseMilitar>();
+        if (vivas.Count <= 1)
+        {
+            Resolver(vivas.Count == 1 ? vivas[0].equipo : -1);
+            return;
+        }
+
+        // Todos contra todos: la partida sigue sin el eliminado
+        RetirarEquipo(equipo);
+    }
+
+    // Quita del mapa las tropas y edificios de un bando eliminado y para su IA
+    void RetirarEquipo(int equipo)
+    {
+        AreaPartida area = MiArea();
+        if (area == null) return;
+
+        foreach (Tropa t in area.TropasDeEquipo(equipo))
+            if (t != null) Destroy(t.gameObject);
+
+        foreach (EdificioReclutamiento e in new List<EdificioReclutamiento>(area.Edificios()))
+            if (e != null && e.equipo == equipo) Destroy(e.gameObject);
+
+        BaseMilitar b = area.BaseDeEquipo(equipo);
+        if (b != null)
+        {
+            IAEnemiga ia = b.GetComponent<IAEnemiga>();
+            if (ia != null && ia.enabled) ia.Detener();
+        }
+    }
+
+    // Cierra la partida: ganador = equipo superviviente, o -1 si es empate
+    void Resolver(int ganador)
+    {
+        if (ResultadoPendiente) return;
+
         ResultadoPendiente = true;
-        EquipoDerrotado = equipoDerrotado;
+        Ganador = ganador;
+        if (ganador < 0) EquipoDerrotado = -1;
 
-        // Si hay un agente al mando, NO reiniciamos: él tiene que poder observar
-        // el final, cobrar su recompensa y decidir cuándo empieza el episodio nuevo.
-        if (HayAgente()) return;
+        RegistrarResultado();
 
-        // Sin agente: comportamiento de siempre
+        // --- Con agentes: cada uno cobra su final y se reinicia UNA vez ---
+        if (HayAgentes())
+        {
+            FinalizarConAgentes();
+            return;
+        }
+
+        // --- Sin agentes: comportamiento de siempre ---
+        AreaPartida area = MiArea();
         if (modoEntrenamiento || area == null || !area.esAreaVisible)
         {
             ReiniciarPartida();
@@ -148,8 +224,92 @@ public class GestorPartida : MonoBehaviour
         }
 
         GameManager gm = FindObjectOfType<GameManager>();
-        if (gm != null) gm.TerminarPartida(equipoDerrotado);
+        if (gm == null) return;
+        if (ganador < 0) gm.TerminarPartidaPorTiempo();
+        else gm.TerminarPartida(ganador == 0 ? 1 : 0); // el cartel es desde el punto de vista del azul
     }
+
+    void FinalizarConAgentes()
+    {
+        List<AgenteRTS> agentes = MiArea().Agentes();
+
+        // 1. Todos ven el final con el resultado anotado
+        foreach (AgenteRTS a in agentes) a.CerrarPartida();
+
+        // 2. Un único reinicio del área
+        ReiniciarPartida();
+
+        // 3. Todos empiezan la partida nueva desde el mismo estado
+        foreach (AgenteRTS a in agentes) a.EmpezarPartida();
+    }
+
+    // Reinicio pedido desde fuera (tecla R, o ML-Agents al reiniciar el
+    // entorno). Si varios agentes lo piden en el mismo fotograma, se hace uno.
+    public void SolicitarReinicio()
+    {
+        if (fotogramaUltimoReinicio == Time.frameCount) return;
+        ReiniciarPartida();
+    }
+
+    // ========================================================================
+    // REGISTRO DE RESULTADOS (para la tabla del torneo)
+    // ========================================================================
+    void RegistrarResultado()
+    {
+        AreaPartida area = MiArea();
+        int idArea = (area != null) ? area.idArea : -1;
+
+        string eliminacion = "";
+        foreach (Eliminacion e in eliminados)
+            eliminacion += $"{e.equipo}@{e.tiempo.ToString("F1", CultureInfo.InvariantCulture)}:{e.motivo};";
+
+        string saludes = "";
+        if (area != null)
+        {
+            foreach (BaseMilitar b in area.Bases())
+                saludes += $"{b.equipo}:{Mathf.RoundToInt(b.salud)};";
+        }
+
+        string etiquetaGanador = Ganador >= 0 ? ConfigArena.Etiqueta(Ganador) : "EMPATE";
+        string duracion = tiempoPartida.ToString("F1", CultureInfo.InvariantCulture);
+
+        Debug.Log($"[A{idArea}] ARENA | partida {episodios + 1} | bandos {ConfigArena.TextoBandos()} | " +
+                  $"etiquetas {ConfigArena.TextoEtiquetas()} | ganador {Ganador} ({etiquetaGanador}) | " +
+                  $"eliminados {eliminacion} | salud {saludes} | duracion {duracion}");
+
+        string ruta = ConfigArena.SalidaCsv;
+        if (string.IsNullOrEmpty(ruta)) return;
+
+        try
+        {
+            bool nuevo = !System.IO.File.Exists(ruta);
+            using (var w = new System.IO.StreamWriter(ruta, true, System.Text.Encoding.UTF8))
+            {
+                if (nuevo) w.WriteLine("fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion");
+                w.WriteLine(string.Join(";", new string[]
+                {
+                    System.DateTime.Now.ToString("s"),
+                    idArea.ToString(),
+                    (episodios + 1).ToString(),
+                    ConfigArena.TextoBandos(),
+                    ConfigArena.TextoEtiquetas(),
+                    Ganador.ToString(),
+                    etiquetaGanador,
+                    eliminacion.Replace(';', '|'),
+                    saludes.Replace(';', '|'),
+                    duracion
+                }));
+            }
+        }
+        catch (System.Exception ex)
+        {
+            Debug.LogWarning($"GestorPartida: no puedo escribir el CSV de resultados ({ruta}): {ex.Message}");
+        }
+    }
+
+    // ========================================================================
+    // REINICIO
+    // ========================================================================
 
     // Segundos transcurridos en la partida actual (lo usa el entorno de RL)
     public float TiempoPartida()
@@ -157,9 +317,19 @@ public class GestorPartida : MonoBehaviour
         return tiempoPartida;
     }
 
+    // Marca el resultado como ya recogido
+    public void ConsumirResultado()
+    {
+        ResultadoPendiente = false;
+        Ganador = -1;
+        EquipoDerrotado = -1;
+        eliminados.Clear();
+    }
+
     public void ReiniciarPartida()
     {
         episodios++;
+        fotogramaUltimoReinicio = Time.frameCount;
         Debug.Log($"GestorPartida: reiniciando partida (episodio {episodios})...");
 
         EstaReiniciando = true;
@@ -224,7 +394,7 @@ public class GestorPartida : MonoBehaviour
         foreach (BaseMilitar b in area.Bases())
         {
             IAEnemiga c = b.GetComponent<IAEnemiga>();
-            if (c != null) c.ReiniciarComandante();
+            if (c != null && c.enabled) c.ReiniciarComandante();
         }
 
         // Las destrucciones pendientes se resuelven al final del frame; hasta entonces

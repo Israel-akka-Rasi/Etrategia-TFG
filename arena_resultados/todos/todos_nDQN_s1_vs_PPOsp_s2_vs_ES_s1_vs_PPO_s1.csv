@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T09:55:14;2;1;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;3;PPO_s1;1@72.4:ruina|0@205.3:castillo|2@245.5:castillo|;0:0|2:0|1:2000|3:2000|;245.5
+2026-12-04T09:55:39;3;1;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;3;PPO_s1;2@157.1:ruina|0@158.1:ruina|1@339.3:castillo|;2:2000|1:0|0:1556|3:2000|;339.3
+2026-12-04T09:56:10;0;1;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;0;nDQN_s1;1@142.7:ruina|2@323.4:castillo|3@464.1:ruina|;2:0|1:2000|3:2000|0:2000|;464.1
+2026-12-04T09:56:16;2;2;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;3;PPO_s1;1@121.3:ruina|0@210.1:ruina|2@247.5:castillo|;0:344|2:0|1:1976|3:2000|;247.5
+2026-12-04T09:56:26;1;1;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;3;PPO_s1;2@300.8:castillo|0@475.3:ruina|1@533.8:castillo|;2:0|3:1988|0:728|1:0|;533.8
+2026-12-04T09:57:40;3;2;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;1;PPOsp_s2;0@169.3:ruina|2@462.7:castillo|3@472.2:castillo|;2:0|1:2000|0:2000|3:0|;472.2
+2026-12-04T09:58:21;1;2;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;3;PPO_s1;2@316.2:castillo|0@387.6:ruina|1@457.5:castillo|;2:0|3:2000|0:1796|1:0|;457.5
+2026-12-04T09:58:21;0;2;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;0;nDQN_s1;1@252.9:ruina|3@395.6:castillo|2@530.0:castillo|;2:0|1:2000|3:0|0:2000|;530.0
+2026-12-04T09:58:27;2;3;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;0;nDQN_s1;1@279.5:ruina|3@467.2:ruina|2@528.9:castillo|;0:2000|2:0|1:1976|3:2000|;528.9
+2026-12-04T10:00:14;3;3;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;-1;EMPATE;0@358.0:ruina|;2:2000|1:2000|0:1964|3:2000|;600.0
+2026-12-04T10:00:17;1;3;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;3;PPO_s1;2@272.1:castillo|0@311.1:ruina|1@430.4:ruina|;2:0|3:2000|0:2000|1:1316|;430.4
+2026-12-04T10:00:44;2;4;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,ES_s1,PPO_s1;0;nDQN_s1;1@367.2:ruina|3@464.1:ruina|2@495.7:ruina|;0:1868|2:584|1:1364|3:176|;495.7

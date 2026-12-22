@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T11:19:13;0;1;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;0;nDQN_s1;3@81.5:ruina|2@90.7:ruina|1@151.9:ruina|;2:1544|1:740|3:2000|0:2000|;151.9
+2026-12-04T11:19:33;1;1;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;1;PPOsp_s2;2@158.1:ruina|3@218.3:ruina|0@252.3:castillo|;2:2000|3:1928|0:0|1:980|;252.3
+2026-12-04T11:19:35;2;1;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;0;nDQN_s1;2@148.9:ruina|1@237.6:ruina|3@266.0:castillo|;0:2000|2:1712|1:2000|3:0|;266.0
+2026-12-04T11:19:35;3;1;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;1;PPOsp_s2;0@126.5:ruina|3@161.1:ruina|2@266.9:castillo|;2:0|1:1568|0:1256|3:824|;266.9
+2026-12-04T11:19:36;0;2;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;0;nDQN_s1;3@95.9:ruina|2@103.0:ruina|1@116.3:ruina|;2:1232|1:644|3:2000|0:2000|;116.3
+2026-12-04T11:20:19;1;2;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;0;nDQN_s1;1@84.6:ruina|3@144.8:ruina|2@240.7:ruina|;2:440|3:1976|0:1688|1:2000|;240.7
+2026-12-04T11:20:19;2;2;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;0;nDQN_s1;2@88.7:ruina|3@195.8:ruina|1@230.7:castillo|;0:2000|2:2000|1:0|3:2000|;230.7
+2026-12-04T11:20:38;3;2;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;1;PPOsp_s2;0@71.3:ruina|3@140.7:castillo|2@311.1:ruina|;2:2000|1:2000|0:2000|3:0|;311.1
+2026-12-04T11:21:02;2;3;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;0;nDQN_s1;2@114.2:ruina|3@190.9:castillo|1@192.9:castillo|;0:2000|2:2000|1:0|3:0|;192.9
+2026-12-04T11:21:11;0;3;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;0;nDQN_s1;2@51.0:ruina|1@144.9:ruina|3@457.3:castillo|;2:2000|1:2000|3:0|0:2000|;457.3
+2026-12-04T11:22:12;0;4;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;0;nDQN_s1;1@94.8:ruina|3@186.6:ruina|2@219.3:ruina|;2:1352|1:2000|3:1952|0:1460|;219.3
+2026-12-04T11:22:19;3;3;agente,agente,agente,agente;nDQN_s1,PPOsp_s2,SAC_s3,ES_s1;1;PPOsp_s2;3@216.1:castillo|0@335.5:ruina|2@401.9:castillo|;2:0|1:1616|0:1184|3:0|;401.9

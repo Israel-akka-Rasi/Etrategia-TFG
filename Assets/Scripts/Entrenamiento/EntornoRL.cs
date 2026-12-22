@@ -56,7 +56,9 @@ public class EntornoRL : MonoBehaviour
     public const int NUM_OBSERVACIONES = 22;
 
     [Header("Identidad del Agente")]
-    public int equipoAgente = 0; // 0 = bando azul
+    // 0 = bando azul. Con la arena puede haber un agente por bando: AreaPartida
+    // fija este número al crear cada uno (ver ConfigArena).
+    public int equipoAgente = 0;
 
     [Header("Prefabs de Edificios (versión del agente)")]
     public GameObject prefabCampamento;
@@ -169,13 +171,38 @@ public class EntornoRL : MonoBehaviour
         GuardarEstadoParaRecompensas();
     }
 
+    // El "castillo enemigo" es el rival más cercano que sigue en juego. En un
+    // 1 contra 1 es siempre el mismo; en un todos contra todos cambia cuando
+    // cae. Así el vector de 22 observaciones no cambia y los modelos entrenados
+    // contra la IA sirven tal cual en cualquier formato.
     void LocalizarCastillos()
     {
         AreaPartida area = MiArea();
         if (area == null) return;
 
         miCastillo = area.BaseDeEquipo(equipoAgente);
-        castilloEnemigo = area.BaseEnemigaMasCercana(equipoAgente, transform.position);
+        Vector3 desde = (miCastillo != null) ? miCastillo.transform.position : transform.position;
+        castilloEnemigo = area.BaseEnemigaMasCercana(equipoAgente, desde);
+    }
+
+    void ActualizarEnemigo()
+    {
+        if (miCastillo == null || castilloEnemigo == null || castilloEnemigo.Eliminada)
+            LocalizarCastillos();
+    }
+
+    // Salud total de los castillos rivales: el daño se premia sobre la suma, así
+    // un cambio de objetivo (un rival eliminado) no se confunde con "curación".
+    // En un 1 contra 1 es exactamente la salud del único enemigo, como antes.
+    float SaludEnemigosTotal()
+    {
+        AreaPartida area = MiArea();
+        if (area == null) return 0f;
+
+        float total = 0f;
+        foreach (BaseMilitar b in area.Bases())
+            if (b.equipo != equipoAgente) total += b.salud;
+        return total;
     }
 
     // ========================================================================
@@ -307,7 +334,7 @@ public class EntornoRL : MonoBehaviour
         posibles[(int)AccionRL.LicenciarSoldado]     = soldados > 0;
 
         // --- Militar ---
-        if (castilloEnemigo == null) LocalizarCastillos();
+        ActualizarEnemigo();
         posibles[(int)AccionRL.AtacarBaseEnemiga]           = ejercito > 0 && castilloEnemigo != null;
         posibles[(int)AccionRL.AsaltarRecolectoresEnemigos] = ejercito > 0 && recolectoresEnemigos > 0;
         posibles[(int)AccionRL.DefenderBase]                = ejercito > 0;
@@ -417,8 +444,7 @@ public class EntornoRL : MonoBehaviour
 
         if (edificio != null)
         {
-            edificio.equipo = equipoAgente;
-            edificio.AsignarCastillo(miCastillo);
+            edificio.AsignarCastillo(miCastillo); // fija el equipo (y el color) del dueño
             edificio.CobrarConstruccion(miCastillo);
 
             // Solo el PRIMER edificio de cada tipo se premia
@@ -571,7 +597,7 @@ public class EntornoRL : MonoBehaviour
 
     bool OrdenarAtaqueGeneral()
     {
-        if (castilloEnemigo == null) LocalizarCastillos();
+        ActualizarEnemigo();
         if (castilloEnemigo == null) return false;
 
         List<Combate> ejercito = MiEjercito();
@@ -717,7 +743,7 @@ public class EntornoRL : MonoBehaviour
     // ========================================================================
     public float[] ObtenerObservaciones()
     {
-        if (miCastillo == null) LocalizarCastillos();
+        ActualizarEnemigo();
 
         // Si todavía no existe el castillo (por ejemplo, al arrancar, antes de
         // que se genere el mapa), devolvemos un vector de ceros del tamaño
@@ -828,7 +854,7 @@ public class EntornoRL : MonoBehaviour
         if (miCastillo == null) LocalizarCastillos();
 
         saludPropiaAnterior = miCastillo != null ? miCastillo.salud : 0f;
-        saludEnemigaAnterior = castilloEnemigo != null ? castilloEnemigo.salud : 0f;
+        saludEnemigaAnterior = SaludEnemigosTotal();
         recursosTotalesAnterior = TotalRecursos();
         nivelAnterior = miCastillo != null ? miCastillo.nivelCastillo : 1;
         tiposEdificioConstruidos.Clear();
@@ -879,17 +905,15 @@ public class EntornoRL : MonoBehaviour
     {
         if (miCastillo == null) return;
 
-        // Daño hecho al castillo enemigo y daño recibido en el propio
-        if (castilloEnemigo != null)
+        // Daño hecho a los castillos enemigos y daño recibido en el propio
+        float saludEnemigos = SaludEnemigosTotal();
+        float dano = saludEnemigaAnterior - saludEnemigos;
+        if (dano > 0)
         {
-            float dano = saludEnemigaAnterior - castilloEnemigo.salud;
-            if (dano > 0)
-            {
-                recompensaAcumulada += (dano / refSaludCastillo) * pesoDanoAlEnemigo;
-                episodioDanoInfligido += dano;
-            }
-            saludEnemigaAnterior = castilloEnemigo.salud;
+            recompensaAcumulada += (dano / refSaludCastillo) * pesoDanoAlEnemigo;
+            episodioDanoInfligido += dano;
         }
+        saludEnemigaAnterior = saludEnemigos;
 
         float danoPropio = saludPropiaAnterior - miCastillo.salud;
         if (danoPropio > 0) recompensaAcumulada -= (danoPropio / refSaludCastillo) * pesoDanoRecibido;
@@ -930,7 +954,9 @@ public class EntornoRL : MonoBehaviour
         if (!finalContabilizado && PartidaTerminada())
         {
             finalContabilizado = true;
-            recompensaAcumulada += AgenteHaGanado() ? recompensaVictoria : recompensaDerrota;
+            if (AgenteHaGanado()) recompensaAcumulada += recompensaVictoria;
+            else if (HuboEmpate()) recompensaAcumulada += RecompensaEmpate();
+            else recompensaAcumulada += recompensaDerrota;
 
             // Arruinarse es peor que perder peleando
             if (EstadoSinSalida()) recompensaAcumulada += penalizacionSinSalida;
@@ -941,6 +967,7 @@ public class EntornoRL : MonoBehaviour
     // Hay que consultarlo ANTES de reiniciar, mientras el resultado sigue anotado.
     public struct ResumenEpisodio
     {
+        public int equipo;
         public bool victoria, empate, ruina, derrotaEnCombate;
         public int recursos, unidadesPerdidas, nivelMaximo, edificios, ataquesLanzados;
         public float danoInfligidoFraccion;
@@ -954,6 +981,7 @@ public class EntornoRL : MonoBehaviour
     public ResumenEpisodio ObtenerResumen()
     {
         ResumenEpisodio r = new ResumenEpisodio();
+        r.equipo = equipoAgente;
         r.victoria = AgenteHaGanado();
         r.ruina = EstadoSinSalida();
         r.empate = !r.ruina && HuboEmpate();
@@ -1041,7 +1069,7 @@ public class EntornoRL : MonoBehaviour
     public bool PartidaTerminada()
     {
         GestorPartida g = Gestor();
-        if (g != null && g.ResultadoPendiente) return true;
+        if (g != null && (g.ResultadoPendiente || g.EstaEliminado(equipoAgente))) return true;
 
         if (EstadoSinSalida()) return true;
 
@@ -1059,29 +1087,64 @@ public class EntornoRL : MonoBehaviour
         GestorPartida g = Gestor();
         if (g != null && g.ResultadoPendiente)
         {
-            return g.EquipoDerrotado >= 0 && g.EquipoDerrotado != equipoAgente;
+            // Gana el último bando en pie (con dos bandos, el que no cayó)
+            return g.Ganador == equipoAgente;
         }
+        if (g != null && g.EstaEliminado(equipoAgente)) return false;
 
         if (castilloEnemigo == null || miCastillo == null) return false;
         return castilloEnemigo.salud <= 0f && miCastillo.salud > 0f;
     }
 
-    // ¿Terminó en empate (tiempo agotado)? Útil para las estadísticas
+    // ¿Terminó en empate (tiempo agotado) y este bando seguía en pie?
     public bool HuboEmpate()
     {
         if (EstadoSinSalida()) return false; // no es empate: es derrota
 
         GestorPartida g = Gestor();
-        return g != null && g.ResultadoPendiente && g.EquipoDerrotado < 0;
+        if (g == null || g.EstaEliminado(equipoAgente)) return false;
+        return g.ResultadoPendiente && g.Ganador < 0;
     }
 
-    public void ReiniciarEpisodio()
+    // ¿Este bando ya está fuera de la partida? (todos contra todos)
+    public bool Eliminado()
     {
         GestorPartida g = Gestor();
-        if (g != null) g.ReiniciarPartida(); // consume el resultado pendiente
+        return g != null && g.EstaEliminado(equipoAgente);
+    }
 
+    // Valor del empate: por defecto el de la derrota (como en v9). Para entrenar
+    // agentes entre sí conviene 0, para que la recompensa sea de suma cero.
+    float RecompensaEmpate()
+    {
+        float v;
+        return ConfigArena.RecompensaEmpate(out v) ? v : recompensaDerrota;
+    }
+
+    // Tras cada acción: si el bando se ha arruinado, queda eliminado. Con dos
+    // bandos eso termina la partida (gana el otro), igual que antes.
+    public void ComprobarEliminacion()
+    {
+        if (!terminarSiNoHaySalida || Eliminado()) return;
+        if (!EstadoSinSalida()) return;
+
+        GestorPartida g = Gestor();
+        if (g != null) g.EliminarEquipo(equipoAgente, "ruina");
+    }
+
+    // Punto de partida de un episodio nuevo, con el área ya reiniciada
+    public void PrepararEpisodio()
+    {
         recompensaAcumulada = 0f;
         LocalizarCastillos();
         GuardarEstadoParaRecompensas();
+    }
+
+    // Reinicia el área y empieza de cero (panel de pruebas y reinicios externos)
+    public void ReiniciarEpisodio()
+    {
+        GestorPartida g = Gestor();
+        if (g != null) g.SolicitarReinicio(); // consume el resultado pendiente
+        PrepararEpisodio();
     }
 }

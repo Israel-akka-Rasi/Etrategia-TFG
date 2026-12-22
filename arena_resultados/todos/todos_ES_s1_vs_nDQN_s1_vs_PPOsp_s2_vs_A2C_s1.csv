@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T11:39:19;0;1;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;1@40.7:ruina|0@92.8:ruina|2@122.8:castillo|;2:0|1:2000|3:2000|0:1640|;122.8
+2026-12-04T11:39:47;2;1;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;1@77.5:ruina|2@205.0:ruina|0@245.1:castillo|;0:0|2:2000|1:2000|3:2000|;245.1
+2026-12-04T11:40:03;1;1;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;1;nDQN_s1;3@183.5:ruina|2@284.5:ruina|0@308.4:castillo|;2:2000|3:1952|0:0|1:2000|;308.4
+2026-12-04T11:40:14;0;2;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;1@75.5:ruina|0@217.5:castillo|2@231.5:castillo|;2:0|1:2000|3:2000|0:0|;231.5
+2026-12-04T11:40:57;0;3;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;2@58.1:ruina|1@160.1:ruina|0@186.5:castillo|;2:2000|1:1520|3:2000|0:0|;186.5
+2026-12-04T11:41:14;3;1;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;-1;EMPATE;0@440.3:castillo|;2:2000|1:2000|0:0|3:1304|;600.0
+2026-12-04T11:41:37;0;4;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;1@116.3:ruina|0@129.5:ruina|2@162.1:castillo|;2:0|1:2000|3:2000|0:2000|;162.1
+2026-12-04T11:41:41;2;2;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;1@125.4:ruina|2@392.7:ruina|0@474.4:castillo|;0:0|2:2000|1:1988|3:2000|;474.4
+2026-12-04T11:42:33;1;2;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;-1;EMPATE;2@62.2:ruina|0@496.8:castillo|;2:2000|3:2000|0:0|1:1856|;600.0
+2026-12-04T11:43:07;0;5;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;2@244.7:ruina|1@330.4:ruina|0@348.7:castillo|;2:2000|1:632|3:2000|0:0|;348.7
+2026-12-04T11:43:24;1;3;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;2@41.8:ruina|1@184.6:ruina|0@223.4:castillo|;2:2000|3:2000|0:0|1:2000|;223.4
+2026-12-04T11:43:35;0;6;agente,agente,agente,agente;ES_s1,nDQN_s1,PPOsp_s2,A2C_s1;3;A2C_s1;2@62.2:ruina|1@74.4:ruina|0@130.8:castillo|;2:2000|1:2000|3:2000|0:0|;130.8

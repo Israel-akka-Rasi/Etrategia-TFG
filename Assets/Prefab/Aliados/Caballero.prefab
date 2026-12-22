@@ -186,11 +186,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Tropa
   equipo: 0
+  tipo: 3
   salud: 100
   saludMaxima: 0
   indicadorSeleccion: {fileID: 410845817477274290}
   barraSalud: {fileID: 6482578537794591523}
-  retratoTropa: {fileID: 21300000, guid: 3175d0bcedd009d46bcf8bb03f1b32b9, type: 3}
+  retratoTropa: {fileID: 21300000, guid: 19f3d705f8679474fa7049cd1135c613, type: 3}
 --- !u!114 &264564440417642682
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -207,6 +208,9 @@ MonoBehaviour:
   rangoAtaque: 1.5
   tiempoEntreAtaques: 1
   radioVision: 8
+  intervaloBusqueda: 0.3
+  margenCambioObjetivo: 1
+  segundosDesenganche: 2
   intervaloRecalculo: 0.25
   umbralMovimientoObjetivo: 1
 --- !u!114 &-2510734480646810618
@@ -226,6 +230,10 @@ MonoBehaviour:
   puedeOro: 0
   tiempoEntreRecoleccion: 1.5
   distanciaDeTrabajo: 1.5
+  distanciaEntrega: 3.5
+  capacidadCarga: 10
+  indicadorCarga: {fileID: 0}
+  trabajarAlNacer: 0
   buscarOtroAlAgotarse: 1
   radioBusquedaNodo: 40
 --- !u!114 &6353139532005990545

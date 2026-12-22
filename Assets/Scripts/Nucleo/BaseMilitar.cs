@@ -4,7 +4,12 @@ using UnityEngine.UI;
 public class BaseMilitar : MonoBehaviour
 {
     [Header("Identidad y Progreso")]
-    public int equipo; // 0 = Azul (Jugador), 1 = Rojo (Enemigo)
+    public int equipo; // 0 = Azul, 1 = Rojo, 2 y 3 en partidas de más de dos bandos
+
+    // TRUE cuando el bando ha quedado fuera de la partida (castillo caído o
+    // ruina). Lo marca el GestorPartida; con más de dos bandos la partida sigue
+    // y este castillo deja de ser un objetivo.
+    [System.NonSerialized] public bool Eliminada = false;
     public int nivelCastillo = 1; // 15 es el máximo
 
     [Header("Bóveda de Recursos")]
@@ -93,7 +98,7 @@ public class BaseMilitar : MonoBehaviour
     {
         if (prefabLeñador != null && puntoSpawn != null)
         {
-            GameObject leñadorInicial = SpawnUtils.SpawnConDesplazamiento(prefabLeñador, puntoSpawn, 1.5f);
+            GameObject leñadorInicial = SpawnUtils.SpawnConDesplazamiento(prefabLeñador, puntoSpawn, 1.5f, equipo);
             AsignarBaseSiEsRecolector(leñadorInicial);
         }
     }
@@ -113,6 +118,7 @@ public class BaseMilitar : MonoBehaviour
         }
 
         salud = saludMaxima;
+        Eliminada = false;
         if (barraSalud != null) barraSalud.fillAmount = 1f;
 
         madera = maderaInicial;
@@ -243,6 +249,8 @@ public class BaseMilitar : MonoBehaviour
     // --- LÓGICA DE COMBATE ---
     public void RecibirDano(int cantidad)
     {
+        if (Eliminada) return; // un castillo caído ya no cuenta
+
         // La vida nunca baja de cero. Sin esto, un castillo ya destruido seguía
         // acumulando daño hasta valores negativos, que podrían colarse en las
         // observaciones del agente como un dato sin sentido.
@@ -283,7 +291,7 @@ public class BaseMilitar : MonoBehaviour
         oro -= costeO;
         poblacionActual++;
 
-        GameObject nuevaTropa = SpawnUtils.SpawnConDesplazamiento(prefab, puntoSpawn);
+        GameObject nuevaTropa = SpawnUtils.SpawnConDesplazamiento(prefab, puntoSpawn, 1.0f, equipo);
         AsignarBaseSiEsRecolector(nuevaTropa);
         AnotarCoste(nuevaTropa, costeM, costeP, costeO);
         ActualizarTextosUI();

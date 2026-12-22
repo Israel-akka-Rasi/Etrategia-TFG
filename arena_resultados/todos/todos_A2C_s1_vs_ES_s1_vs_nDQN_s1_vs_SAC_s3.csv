@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T11:46:18;1;1;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;0;A2C_s1;2@57.1:ruina|3@88.7:ruina|1@152.0:castillo|;2:2000|3:2000|0:2000|1:0|;152.0
+2026-12-04T11:46:24;3;1;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;2;nDQN_s1;1@119.3:ruina|0@131.2:castillo|3@176.4:ruina|;2:2000|1:2000|0:0|3:1964|;176.4
+2026-12-04T11:47:19;2;1;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;0;A2C_s1;2@195.8:ruina|1@232.9:castillo|3@396.8:ruina|;0:2000|2:2000|1:0|3:1244|;396.8
+2026-12-04T11:47:40;3;2;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;2;nDQN_s1;3@58.1:ruina|0@139.7:ruina|1@308.5:castillo|;2:2000|1:0|0:2000|3:2000|;308.5
+2026-12-04T11:47:51;1;2;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;0;A2C_s1;2@108.1:ruina|1@311.1:ruina|3@384.6:ruina|;2:908|3:1148|0:1580|1:1280|;384.6
+2026-12-04T11:48:00;0;1;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;0;A2C_s1;1@352.2:castillo|2@534.5:ruina|3@580.2:castillo|;2:1484|1:0|3:0|0:1940|;580.2
+2026-12-04T11:48:43;3;3;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;2;nDQN_s1;1@113.2:ruina|0@233.5:ruina|3@274.3:ruina|;2:2000|1:2000|0:488|3:1916|;274.3
+2026-12-04T11:48:50;2;2;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;0;A2C_s1;2@109.1:ruina|1@125.5:ruina|3@393.2:castillo|;0:2000|2:1880|1:1412|3:0|;393.2
+2026-12-04T11:49:26;3;4;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;2;nDQN_s1;1@143.8:ruina|0@157.1:ruina|3@198.9:ruina|;2:2000|1:2000|0:452|3:1568|;198.9
+2026-12-04T11:49:28;0;2;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;2;nDQN_s1;1@264.3:castillo|0@290.7:ruina|3@395.0:castillo|;2:956|1:0|3:0|0:2000|;395.0
+2026-12-04T11:49:59;3;5;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;2;nDQN_s1;1@119.3:ruina|3@127.5:ruina|0@139.7:castillo|;2:2000|1:2000|0:0|3:1040|;139.7
+2026-12-04T11:49:59;2;3;agente,agente,agente,agente;A2C_s1,ES_s1,nDQN_s1,SAC_s3;0;A2C_s1;1@107.1:ruina|2@114.2:ruina|3@309.0:ruina|;0:1712|2:1388|1:1844|3:1196|;309.0

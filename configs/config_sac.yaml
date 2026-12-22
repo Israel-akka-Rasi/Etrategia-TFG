@@ -1,0 +1,43 @@
+# SAC discreto (ML-Agents 1.1) contra la IA programada. Fase C del torneo.
+#
+# Mismas condiciones que PPO v9 y la familia DQN, para que la comparación sea justa:
+#   - mismo ejecutable v9 y la misma partida (agente contra IA, sin argumentos de arena);
+#   - misma red: 2 capas de 128 con normalización de observaciones (igual que PPO);
+#   - mismo gamma 0,998 y el mismo presupuesto de 500.000 decisiones;
+#   - 4 ejecutables x 4 áreas, velocidad x20 y 300 fps (en la línea de comandos).
+# Lo propio de SAC (memoria de repetición, arranque y frecuencia de actualización)
+# copia los valores de DQN: memoria de 200.000, empieza a aprender a las 10.000
+# decisiones y hace un paso de gradiente cada 4 decisiones.
+
+behaviors:
+  AgenteRTS:
+    trainer_type: sac
+
+    hyperparameters:
+      learning_rate: 0.0003            # igual que PPO
+      learning_rate_schedule: constant # lo habitual en SAC (ML-Agents lo recomienda así)
+      batch_size: 256                  # igual que PPO
+      buffer_size: 200000              # memoria de repetición, igual que DQN
+      buffer_init_steps: 10000         # decisiones al azar antes de aprender, igual que DQN
+      steps_per_update: 4              # un paso de gradiente cada 4 decisiones, igual que DQN
+      tau: 0.005                       # actualización suave de las redes objetivo (valor por defecto)
+      init_entcoef: 0.5                # peso inicial de la entropía; se ajusta solo durante el entrenamiento
+      save_replay_buffer: true         # guarda la memoria en cada checkpoint: si el PC se cae,
+                                       # --resume sigue con ella (no cambia el aprendizaje)
+
+    network_settings:
+      hidden_units: 128
+      num_layers: 2
+      normalize: true
+
+    reward_signals:
+      extrinsic:
+        gamma: 0.998
+        strength: 1.0
+
+    max_steps: 500000
+    time_horizon: 128
+    summary_freq: 10000
+
+    keep_checkpoints: 5
+    checkpoint_interval: 50000

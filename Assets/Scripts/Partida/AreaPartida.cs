@@ -15,6 +15,9 @@ using System.Collections.Generic;
 // y con varias áreas, esa diferencia es enorme.
 // ============================================================================
 
+// Se despierta antes que el resto: tiene que preparar los agentes de cada
+// bando (ver ConfigurarBandos) antes de que ML-Agents los registre.
+[DefaultExecutionOrder(-800)]
 public class AreaPartida : MonoBehaviour
 {
     // Todas las áreas vivas de la escena
@@ -38,7 +41,89 @@ public class AreaPartida : MonoBehaviour
 
     void Awake()
     {
+        // Modo jugador: solo se juega la partida visible. Las demás áreas (que
+        // existen para entrenar en paralelo) se apagan antes de registrarse.
+        if (ConfigArena.HayJugador && !esAreaVisible)
+        {
+            gameObject.SetActive(false);
+            return;
+        }
+
         if (!Todas.Contains(this)) Todas.Add(this);
+        ConfigurarBandos();
+    }
+
+    // ========================================================================
+    // BANDOS CONTROLADOS POR AGENTES
+    // El prefab trae UN agente (el objeto "EntornoRL", con EntornoRL, AgenteRTS
+    // y Behavior Parameters). Si la configuración pide más bandos de agente
+    // (por ejemplo "agente,agente"), se clona ese objeto, uno por bando, con su
+    // número de equipo y su Team Id. Si no pide ninguno ("ia,ia"), se apaga.
+    // Sin configuración personalizada no se toca nada: todo queda como en v9.
+    //
+    // Los clones se configuran con la plantilla DESACTIVADA, para que ML-Agents
+    // los registre ya con su equipo correcto al activarlos.
+    // ========================================================================
+    void ConfigurarBandos()
+    {
+        if (!ConfigArena.Personalizada) return;
+
+        AgenteRTS plantilla = GetComponentInChildren<AgenteRTS>(true);
+        if (plantilla == null)
+        {
+            if (ConfigArena.NumeroAgentes > 0)
+                Debug.LogWarning($"[A{idArea}] AreaPartida: la configuración pide agentes, pero el área no tiene ningún AgenteRTS.");
+            return;
+        }
+
+        GameObject original = plantilla.gameObject;
+        original.SetActive(false);
+
+        List<GameObject> activar = new List<GameObject>();
+        bool plantillaUsada = false;
+
+        for (int equipo = 0; equipo < ConfigArena.NumeroBandos; equipo++)
+        {
+            if (!ConfigArena.EsAgente(equipo)) continue;
+
+            GameObject objeto;
+            if (!plantillaUsada)
+            {
+                objeto = original;
+                plantillaUsada = true;
+            }
+            else
+            {
+                // Se clona desactivado (porque el original lo está)
+                objeto = Instantiate(original, original.transform.parent);
+            }
+
+            objeto.name = $"EntornoRL (equipo {equipo})";
+            AgenteRTS.ConfigurarEquipo(objeto, equipo);
+            activar.Add(objeto);
+        }
+
+        foreach (GameObject g in activar) g.SetActive(true);
+
+        Debug.Log($"[A{idArea}] AreaPartida: {activar.Count} agente(s) preparados ({ConfigArena.TextoBandos()}).");
+    }
+
+    // Agentes de aprendizaje ACTIVOS en esta partida (uno por bando de agente)
+    public List<AgenteRTS> Agentes()
+    {
+        List<AgenteRTS> lista = new List<AgenteRTS>();
+        foreach (AgenteRTS a in GetComponentsInChildren<AgenteRTS>(false))
+            if (a.isActiveAndEnabled) lista.Add(a);
+        return lista;
+    }
+
+    // Entornos de aprendizaje ACTIVOS en esta partida
+    public List<EntornoRL> Entornos()
+    {
+        List<EntornoRL> lista = new List<EntornoRL>();
+        foreach (EntornoRL e in GetComponentsInChildren<EntornoRL>(false))
+            if (e.isActiveAndEnabled) lista.Add(e);
+        return lista;
     }
 
     void OnDestroy()
@@ -131,7 +216,8 @@ public class AreaPartida : MonoBehaviour
         return null;
     }
 
-    // El castillo enemigo más cercano a un punto
+    // El castillo enemigo más cercano a un punto (solo bandos que siguen en
+    // juego: en un todos contra todos, un castillo caído deja de ser objetivo)
     public BaseMilitar BaseEnemigaMasCercana(int miEquipo, Vector3 desde)
     {
         BaseMilitar mejor = null;
@@ -139,11 +225,20 @@ public class AreaPartida : MonoBehaviour
 
         foreach (BaseMilitar b in Bases())
         {
-            if (b.equipo == miEquipo) continue;
+            if (b.equipo == miEquipo || b.Eliminada) continue;
             float d = Vector3.Distance(desde, b.transform.position);
             if (d < minima) { minima = d; mejor = b; }
         }
         return mejor;
+    }
+
+    // Castillos de los bandos que siguen en juego
+    public List<BaseMilitar> BasesVivas()
+    {
+        List<BaseMilitar> lista = new List<BaseMilitar>();
+        foreach (BaseMilitar b in Bases())
+            if (!b.Eliminada) lista.Add(b);
+        return lista;
     }
 
     // Tropas de un equipo dentro de esta partida
@@ -189,12 +284,15 @@ public class AreaPartida : MonoBehaviour
     // con el entorno suelto en la raíz), lo buscamos en la escena. Sin este
     // respaldo el gestor creería que no hay agente y reiniciaría por su cuenta,
     // impidiendo que el agente llegue a ver el final del episodio.
+    // Con varios bandos de agente hay varios entornos: este devuelve el primero
+    // ACTIVO (lo usan el panel de pruebas y la interfaz). Para todos, Entornos().
     private EntornoRL entorno;
     public EntornoRL Entorno()
     {
-        if (entorno != null) return entorno;
+        if (entorno != null && entorno.isActiveAndEnabled) return entorno;
 
-        entorno = GetComponentInChildren<EntornoRL>(true);
+        entorno = GetComponentInChildren<EntornoRL>(false);
+        if (entorno == null) entorno = GetComponentInChildren<EntornoRL>(true);
         if (entorno == null) entorno = FindObjectOfType<EntornoRL>();
 
         return entorno;

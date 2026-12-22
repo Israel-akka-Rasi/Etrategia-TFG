@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T10:16:52;1;1;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;2;PPO_s1;3@82.6:ruina|0@182.5:ruina|1@231.1:castillo|;2:2000|3:1964|0:2000|1:0|;231.1
+2026-12-04T10:16:56;3;1;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;3;nDQN_s1;0@87.7:ruina|1@206.0:ruina|2@246.8:ruina|;2:404|1:2000|0:2000|3:560|;246.8
+2026-12-04T10:17:27;1;2;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;2;PPO_s1;3@48.9:ruina|1@137.7:ruina|0@151.5:castillo|;2:2000|3:2000|0:0|1:2000|;151.5
+2026-12-04T10:17:31;2;1;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;3;nDQN_s1;1@114.8:castillo|2@349.8:ruina|0@401.3:castillo|;0:0|2:1988|1:0|3:2000|;401.3
+2026-12-04T10:17:37;3;2;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;2;PPO_s1;0@119.3:ruina|1@155.1:ruina|3@187.2:castillo|;2:1712|1:2000|0:1988|3:0|;187.2
+2026-12-04T10:18:00;1;3;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;2;PPO_s1;3@50.9:ruina|0@114.2:ruina|1@154.0:ruina|;2:2000|3:2000|0:2000|1:788|;154.0
+2026-12-04T10:18:18;0;1;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;-1;EMPATE;2@317.5:castillo|1@504.4:castillo|;2:0|1:0|3:2000|0:776|;600.0
+2026-12-04T10:18:18;3;3;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;2;PPO_s1;0@57.1:ruina|3@103.0:ruina|1@166.5:castillo|;2:2000|1:0|0:2000|3:1820|;166.5
+2026-12-04T10:19:02;3;4;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;3;nDQN_s1;0@94.8:ruina|2@169.9:castillo|1@172.3:ruina|;2:0|1:2000|0:2000|3:1928|;172.3
+2026-12-04T10:19:12;1;4;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;2;PPO_s1;3@107.1:ruina|0@209.1:ruina|1@276.3:castillo|;2:2000|3:2000|0:2000|1:0|;276.3
+2026-12-04T10:19:32;2;2;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;2;PPO_s1;0@380.4:ruina|1@413.1:castillo|3@492.4:castillo|;0:1784|2:1784|1:0|3:0|;492.4
+2026-12-04T10:19:45;0;2;agente,agente,agente,agente;SAC_s3,ES_s1,PPO_s1,nDQN_s1;3;nDQN_s1;1@295.1:castillo|0@340.7:ruina|2@351.1:castillo|;2:0|1:0|3:2000|0:728|;351.1

@@ -1,0 +1,65 @@
+{
+    "AgenteRTS": {
+        "checkpoints": [
+            {
+                "steps": 349875,
+                "file_path": "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-349875.onnx",
+                "reward": 2.09250009059906,
+                "creation_time": 1790442590.087051,
+                "auxillary_file_paths": [
+                    "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-349875.pt"
+                ]
+            },
+            {
+                "steps": 399991,
+                "file_path": "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-399991.onnx",
+                "reward": null,
+                "creation_time": 1790443013.6702497,
+                "auxillary_file_paths": [
+                    "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-399991.pt"
+                ]
+            },
+            {
+                "steps": 449909,
+                "file_path": "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-449909.onnx",
+                "reward": 2.3735000689824424,
+                "creation_time": 1790443437.5087183,
+                "auxillary_file_paths": [
+                    "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-449909.pt"
+                ]
+            },
+            {
+                "steps": 499984,
+                "file_path": "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-499984.onnx",
+                "reward": 1.9500001072883606,
+                "creation_time": 1790443875.8473754,
+                "auxillary_file_paths": [
+                    "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-499984.pt"
+                ]
+            },
+            {
+                "steps": 500240,
+                "file_path": "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-500240.onnx",
+                "reward": 1.9500001072883606,
+                "creation_time": 1790443875.9010293,
+                "auxillary_file_paths": [
+                    "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-500240.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 500240,
+            "file_path": "results\\ppo_v5_mascara\\AgenteRTS.onnx",
+            "reward": 1.9500001072883606,
+            "creation_time": 1790443875.9010293,
+            "auxillary_file_paths": [
+                "results\\ppo_v5_mascara\\AgenteRTS\\AgenteRTS-500240.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.1+cpu"
+    }
+}

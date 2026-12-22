@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T11:58:44;2;1;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;2@181.5:ruina|0@213.1:ruina|1@242.7:ruina|;0:2000|2:2000|1:1532|3:2000|;242.7
+2026-12-04T11:58:48;0;1;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;2@67.3:ruina|1@237.4:castillo|0@269.1:castillo|;2:2000|1:0|3:2000|0:0|;269.1
+2026-12-04T11:59:16;2;2;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;1@89.7:ruina|2@137.7:ruina|0@178.3:castillo|;0:0|2:2000|1:2000|3:2000|;178.3
+2026-12-04T11:59:19;0;2;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;2@92.8:ruina|0@132.5:ruina|1@164.1:castillo|;2:2000|1:0|3:2000|0:1940|;164.1
+2026-12-04T11:59:43;1;1;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;2@80.5:ruina|0@448.8:castillo|1@559.0:ruina|;2:2000|3:2000|0:0|1:1928|;559.0
+2026-12-04T11:59:50;3;1;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;-1;EMPATE;;2:2000|1:2000|0:224|3:2000|;600.0
+2026-12-04T11:59:51;0;3;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;2@113.2:ruina|1@127.5:ruina|0@175.0:castillo|;2:1976|1:2000|3:2000|0:0|;175.0
+2026-12-04T12:00:06;2;3;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;1@87.7:ruina|0@257.0:ruina|2@266.5:castillo|;0:2000|2:0|1:1988|3:2000|;266.5
+2026-12-04T12:00:30;0;4;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;2@31.6:ruina|0@124.4:ruina|1@202.9:ruina|;2:2000|1:356|3:2000|0:1988|;202.9
+2026-12-04T12:00:49;1;2;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;2@45.9:ruina|0@299.5:castillo|1@349.8:castillo|;2:2000|3:2000|0:0|1:0|;349.8
+2026-12-04T12:00:56;0;5;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;2@65.3:ruina|0@113.5:castillo|1@139.6:castillo|;2:2000|1:0|3:2000|0:0|;139.6
+2026-12-04T12:01:02;2;4;agente,agente,agente,agente;ES_s1,PPOsp_s2,SAC_s3,A2C_s1;3;A2C_s1;1@95.8:ruina|0@256.4:castillo|2@293.7:ruina|;0:0|2:1376|1:2000|3:2000|;293.7

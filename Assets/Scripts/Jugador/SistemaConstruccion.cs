@@ -16,8 +16,14 @@ public class SistemaConstruccion : MonoBehaviour
     public LayerMask capaObstaculos;
     public float radioColision = 1.2f;
 
+    [Header("Orientación")]
+    [Tooltip("Gira el edificio para que su puerta quede de cara a la cámara")]
+    public bool puertaHaciaCamara = true;
+
     private GameObject hologramaActual;
     private GameObject prefabRealActual;
+    private GameObject prefabHologramaActual;
+    private Vector3 puertaLocal = Vector3.forward; // hacia dónde mira la puerta con el edificio sin girar
     private BaseMilitar castilloJugador; // El "banco" del que se cobra
     private List<MeshRenderer> renderersHolograma = new List<MeshRenderer>();
 
@@ -67,6 +73,9 @@ public class SistemaConstruccion : MonoBehaviour
 
         hologramaActual = Instantiate(prefabHolograma);
         prefabRealActual = prefabReal;
+        prefabHologramaActual = prefabHolograma;
+        puertaLocal = DireccionPuerta(prefabReal, datos);
+        hologramaActual.transform.rotation = RotacionHolograma();
 
         renderersHolograma.Clear();
         renderersHolograma.AddRange(hologramaActual.GetComponentsInChildren<MeshRenderer>());
@@ -89,6 +98,7 @@ public class SistemaConstruccion : MonoBehaviour
         if (Physics.Raycast(rayo, out RaycastHit hit, 100f, capaSuelo))
         {
             hologramaActual.transform.position = hit.point;
+            hologramaActual.transform.rotation = RotacionHolograma();
 
             // 1. ¿Está dentro de nuestro territorio?
             float distancia = Vector3.Distance(hit.point, castilloCentro.position);
@@ -131,7 +141,7 @@ public class SistemaConstruccion : MonoBehaviour
             return;
         }
 
-        GameObject nuevoEdificio = Instantiate(prefabRealActual, posicion, Quaternion.identity);
+        GameObject nuevoEdificio = Instantiate(prefabRealActual, posicion, RotacionEdificio());
 
         // Lo metemos en el contenedor dinámico para que se limpie al reiniciar episodio
         AreaPartida area = AreaPartida.AreaVisible();
@@ -158,6 +168,49 @@ public class SistemaConstruccion : MonoBehaviour
 
         Destroy(hologramaActual);
         hologramaActual = null;
+    }
+
+    // ====================================================================
+    // ORIENTACIÓN: la puerta de cara a la cámara
+    // Cada edificio trae la puerta hacia un lado distinto (+Z, +X, -X...), así
+    // que no basta con un giro fijo. Su punto de aparición de tropas está justo
+    // delante de la puerta: la dirección del centro del edificio a ese punto
+    // es hacia donde mira la entrada. Se gira el edificio sobre el eje vertical
+    // hasta que esa dirección apunte a la cámara.
+    // ====================================================================
+
+    // Dirección de la puerta en el espacio de la raíz del prefab
+    static Vector3 DireccionPuerta(GameObject prefabReal, EdificioReclutamiento datos)
+    {
+        if (prefabReal == null || datos == null || datos.puntoSpawn == null) return Vector3.forward;
+
+        Vector3 local = prefabReal.transform.InverseTransformPoint(datos.puntoSpawn.position);
+        local.y = 0f;
+        return local.sqrMagnitude > 0.0001f ? local.normalized : Vector3.forward;
+    }
+
+    // Giro con el que se instancia el edificio real (sustituye al giro de su raíz)
+    Quaternion RotacionEdificio()
+    {
+        Camera camara = Camera.main;
+        if (!puertaHaciaCamara || camara == null) return Quaternion.identity;
+
+        Vector3 haciaCamara = -camara.transform.forward;
+        haciaCamara.y = 0f;
+        if (haciaCamara.sqrMagnitude < 0.0001f) return Quaternion.identity;
+
+        float angulo = Vector3.SignedAngle(puertaLocal, haciaCamara.normalized, Vector3.up);
+        return Quaternion.AngleAxis(angulo, Vector3.up);
+    }
+
+    // El holograma se gira igual que quedará el edificio. Su prefab puede traer
+    // un giro de raíz distinto al del edificio real: se compensa la diferencia.
+    Quaternion RotacionHolograma()
+    {
+        if (prefabRealActual == null || prefabHologramaActual == null) return Quaternion.identity;
+        return RotacionEdificio()
+             * Quaternion.Inverse(prefabRealActual.transform.rotation)
+             * prefabHologramaActual.transform.rotation;
     }
 
     private void CambiarColorHolograma(Material nuevoMaterial)

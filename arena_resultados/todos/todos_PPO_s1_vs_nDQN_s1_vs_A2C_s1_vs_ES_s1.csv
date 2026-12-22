@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T10:22:32;0;1;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;2;A2C_s1;1@21.4:ruina|0@308.0:ruina|3@377.6:castillo|;2:2000|1:2000|3:0|0:2000|;377.6
+2026-12-04T10:22:38;1;1;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;1;nDQN_s1;0@168.3:ruina|2@369.3:castillo|3@410.2:castillo|;2:0|3:0|0:1748|1:2000|;410.2
+2026-12-04T10:23:12;2;1;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;2;A2C_s1;1@64.2:ruina|3@567.1:ruina|0@569.2:ruina|;0:1664|2:2000|1:2000|3:2000|;569.2
+2026-12-04T10:23:19;3;1;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;-1;EMPATE;0@229.8:castillo|;2:2000|1:2000|0:0|3:764|;600.0
+2026-12-04T10:23:25;1;2;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;0;PPO_s1;2@81.5:ruina|1@164.2:ruina|3@225.6:castillo|;2:1952|3:0|0:2000|1:1472|;225.6
+2026-12-04T10:24:12;2;2;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;0;PPO_s1;1@36.7:ruina|2@214.0:castillo|3@276.1:castillo|;0:2000|2:0|1:2000|3:0|;276.1
+2026-12-04T10:24:19;0;2;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;2;A2C_s1;1@44.8:ruina|0@449.8:ruina|3@503.6:castillo|;2:2000|1:2000|3:0|0:1940|;503.6
+2026-12-04T10:24:29;3;2;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;1;nDQN_s1;3@211.9:castillo|0@291.3:castillo|2@333.3:castillo|;2:0|1:2000|0:0|3:0|;333.3
+2026-12-04T10:24:47;2;3;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;0;PPO_s1;1@45.9:ruina|2@117.2:castillo|3@182.1:castillo|;0:2000|2:0|1:2000|3:0|;182.1
+2026-12-04T10:24:52;1;3;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;1;nDQN_s1;2@219.3:ruina|0@277.5:castillo|3@416.1:castillo|;2:1748|3:0|0:0|1:2000|;416.1
+2026-12-04T10:25:17;2;4;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;2;A2C_s1;1@38.7:ruina|3@119.3:ruina|0@120.3:ruina|;0:1952|2:2000|1:2000|3:2000|;120.3
+2026-12-04T10:26:23;2;5;agente,agente,agente,agente;PPO_s1,nDQN_s1,A2C_s1,ES_s1;0;PPO_s1;1@32.6:ruina|2@188.7:ruina|3@255.1:castillo|;0:2000|2:1328|1:2000|3:0|;255.1

@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.EventSystems;
@@ -24,6 +25,7 @@ public class UIManager : MonoBehaviour
     public TextMeshProUGUI txtVidaUnidad;
     public TextMeshProUGUI txtAtaqueUnidad;
     public Image imgRetratoUnidad;
+    public Image barraVidaUnidad; // Relleno de la barra de vida (lo crea el tema medieval)
     public Button botonLicenciar; // Retira la unidad seleccionada y devuelve parte del coste
 
     [Header("Menús")]
@@ -72,6 +74,11 @@ public class UIManager : MonoBehaviour
 
     private Tropa tropaSeleccionada;
 
+    // Paleta del tema medieval (piedra y hierro): texto crema sobre piedra oscura
+    private static readonly Color colorTexto = new Color(0.91f, 0.84f, 0.67f);
+    private static readonly Color colorAviso = new Color(0.95f, 0.55f, 0.45f);  // falta algo
+    private static readonly Color colorApagado = new Color(0.62f, 0.62f, 0.64f); // no disponible
+
     // Guardamos aquí el castillo del jugador para no buscarlo en cada clic de botón.
     private BaseMilitar baseJugador;
 
@@ -92,7 +99,9 @@ public class UIManager : MonoBehaviour
         {
             if (tropaSeleccionada != null)
             {
-                txtVidaUnidad.text = "HP: " + (int)tropaSeleccionada.salud + " / " + (int)tropaSeleccionada.saludMaxima;
+                txtVidaUnidad.text = (int)tropaSeleccionada.salud + " / " + (int)tropaSeleccionada.saludMaxima;
+                if (barraVidaUnidad != null && tropaSeleccionada.saludMaxima > 0)
+                    barraVidaUnidad.fillAmount = Mathf.Clamp01(tropaSeleccionada.salud / tropaSeleccionada.saludMaxima);
             }
             else
             {
@@ -115,7 +124,7 @@ public class UIManager : MonoBehaviour
 
     public void ActualizarEconomia(int nivel, int popActual, int popMax, int madera, int piedra, int oro)
     {
-        txtNivelCastillo.text = "Nivel: " + nivel;
+        txtNivelCastillo.text = "Castillo · Nivel " + nivel;
         txtPoblacion.text = "Población: " + popActual + " / " + popMax;
         txtMadera.text = "Madera: " + madera;
         txtPiedra.text = "Piedra: " + piedra;
@@ -123,6 +132,7 @@ public class UIManager : MonoBehaviour
 
         ActualizarCosteMejora();
         RefrescarPanelConstruccion();
+        RefrescarBotonesReclutamiento();
     }
 
     // Muestra cuánto cuesta el siguiente nivel y marca en rojo lo que falta
@@ -138,7 +148,7 @@ public class UIManager : MonoBehaviour
             if (esMaximo)
             {
                 txtCosteMejora.text = "Nivel máximo";
-                txtCosteMejora.color = Color.white;
+                txtCosteMejora.color = colorTexto;
             }
             else
             {
@@ -146,13 +156,8 @@ public class UIManager : MonoBehaviour
                 castillo.CosteSiguienteNivel(out m, out p, out o);
 
                 // Solo mostramos los recursos que de verdad hacen falta
-                string linea = "Mejora: ";
-                if (m > 0) linea += $"M {castillo.madera}/{m}  ";
-                if (p > 0) linea += $"P {castillo.piedra}/{p}  ";
-                if (o > 0) linea += $"O {castillo.oro}/{o}";
-
-                txtCosteMejora.text = linea.TrimEnd();
-                txtCosteMejora.color = castillo.PuedeMejorar() ? Color.white : Color.red;
+                txtCosteMejora.text = "Mejora: " + TextoCoste(m, p, o);
+                txtCosteMejora.color = castillo.PuedeMejorar() ? colorTexto : colorAviso;
             }
         }
 
@@ -166,13 +171,46 @@ public class UIManager : MonoBehaviour
     {
         tropaSeleccionada = tropa;
         panelSeleccion.SetActive(true);
-        txtNombreUnidad.text = tropa.gameObject.name.Replace("(Clone)", "");
-        txtAtaqueUnidad.text = "Daño: " + ataque;
+        txtNombreUnidad.text = NombreVisible(tropa.tipo);
 
-        if (imgRetratoUnidad != null && tropa.retratoTropa != null)
+        // Los recolectores no combaten: en lugar de "Daño: 0" se indica qué recogen
+        txtAtaqueUnidad.text = tropa.EsRecolector()
+            ? "Recolecta: " + RecursoQueRecolecta(tropa.tipo)
+            : "Daño: " + ataque;
+
+        if (imgRetratoUnidad != null)
         {
+            // Sin retrato, la imagen se oculta. Antes se quedaba el de la última
+            // unidad seleccionada (un leñador aparecía con la cara del caballero).
+            bool hayRetrato = tropa.retratoTropa != null;
             imgRetratoUnidad.sprite = tropa.retratoTropa;
-            imgRetratoUnidad.color = Color.white;
+            imgRetratoUnidad.color = hayRetrato ? Color.white : new Color(1f, 1f, 1f, 0f);
+        }
+    }
+
+    // Nombre para la ficha. Se deduce del tipo, no del nombre del objeto,
+    // que arrastra "(Clone)" y los sufijos de los prefabs.
+    static string NombreVisible(TipoTropa tipo)
+    {
+        switch (tipo)
+        {
+            case TipoTropa.Lenador:   return "Leñador";
+            case TipoTropa.Minero:    return "Minero";
+            case TipoTropa.Tesorero:  return "Recolector de oro";
+            case TipoTropa.Caballero: return "Caballero";
+            case TipoTropa.Arquero:   return "Arquero";
+            case TipoTropa.Gladiador: return "Gladiador";
+            default:                  return tipo.ToString();
+        }
+    }
+
+    static string RecursoQueRecolecta(TipoTropa tipo)
+    {
+        switch (tipo)
+        {
+            case TipoTropa.Lenador: return "madera";
+            case TipoTropa.Minero:  return "piedra";
+            default:                return "oro";
         }
     }
 
@@ -260,7 +298,7 @@ public class UIManager : MonoBehaviour
         if (datos == null || castillo == null)
         {
             texto.text = $"{nombre} (?)";
-            texto.color = Color.gray;
+            texto.color = colorApagado;
             boton.interactable = false;
             return;
         }
@@ -274,18 +312,18 @@ public class UIManager : MonoBehaviour
         // El texto explica por qué no se puede, que es lo útil para el jugador
         if (!nivelOk)
         {
-            texto.text = $"{nombre} — Nivel {datos.nivelRequerido}";
-            texto.color = Color.red;
+            texto.text = $"Requiere castillo nivel {datos.nivelRequerido}";
+            texto.color = colorAviso;
         }
         else if (!limiteOk)
         {
-            texto.text = $"{nombre} ({cantidad}/{limiteEdificios}) — Límite";
-            texto.color = Color.gray;
+            texto.text = $"Límite alcanzado ({cantidad}/{limiteEdificios})";
+            texto.color = colorApagado;
         }
         else
         {
-            texto.text = $"{nombre} ({cantidad}/{limiteEdificios})  M:{datos.costeConstruccionMadera} P:{datos.costeConstruccionPiedra} O:{datos.costeConstruccionOro}";
-            texto.color = recursosOk ? Color.white : Color.red;
+            texto.text = $"{cantidad}/{limiteEdificios}  ·  " + TextoCoste(datos.costeConstruccionMadera, datos.costeConstruccionPiedra, datos.costeConstruccionOro);
+            texto.color = recursosOk ? colorTexto : colorAviso;
         }
 
         boton.interactable = limiteOk && nivelOk && recursosOk;
@@ -348,6 +386,8 @@ public class UIManager : MonoBehaviour
         else if (edificio.nombreEdificio == "Galeria de Tiro") { if (panelGaleriaTiro != null) panelGaleriaTiro.SetActive(true); }
         else if (edificio.nombreEdificio == "Gremio Comercial") { if (panelGremioComercial != null) panelGremioComercial.SetActive(true); }
         else if (edificio.nombreEdificio == "Coliseo") { if (panelColiseo != null) panelColiseo.SetActive(true); }
+
+        RefrescarBotonesReclutamiento();
     }
 
     public void BotonReclutarTropaEnEdificio()
@@ -368,7 +408,6 @@ public class UIManager : MonoBehaviour
         edificioSeleccionado = null;
     }
 
-    // --- MODO PRUEBA: BOTONES DEL CASTILLO SIEMPRE ACTIVOS ---
     public void MostrarPanelReclutamiento(bool mostrar, int nivelActual)
     {
         if (panelReclutamiento == null) return;
@@ -376,8 +415,98 @@ public class UIManager : MonoBehaviour
         panelReclutamiento.SetActive(mostrar);
         if (!mostrar) return;
 
-        // Leñador y Caballero no tienen requisitos: siempre disponibles.
-        if (botonLeñador != null) botonLeñador.interactable = true;
-        if (botonCaballero != null) botonCaballero.interactable = true;
+        RefrescarBotonesReclutamiento();
+    }
+
+    // ====================================================================
+    // BOTONES DE RECLUTAR
+    // El texto se genera con el coste REAL, el que cobra el castillo o el
+    // edificio. Antes estaba escrito a mano en la escena y no coincidía (el
+    // gladiador ponía 50/30/15 y cuesta 30/15/5), así que parecía que se
+    // reclutaba sin tener los recursos. El botón se desactiva y el texto se
+    // pone en rojo si faltan recursos o población.
+    // ====================================================================
+    private readonly Dictionary<TextMeshProUGUI, Color> coloresOriginales = new Dictionary<TextMeshProUGUI, Color>();
+    private static readonly Color colorFalta = colorAviso;
+
+    void RefrescarBotonesReclutamiento()
+    {
+        BaseMilitar castillo = ObtenerBaseJugador();
+        if (castillo == null) return;
+
+        if (panelReclutamiento != null && panelReclutamiento.activeSelf)
+        {
+            ConfigurarBotonReclutar(botonLeñador, "Leñador", castillo.costeLeñador, 0, 0, castillo);
+            ConfigurarBotonReclutar(botonCaballero, "Caballero", castillo.costeCaballero, 0, 0, castillo);
+        }
+
+        if (edificioSeleccionado != null)
+        {
+            EdificioReclutamiento e = edificioSeleccionado;
+            Tropa tropa = e.prefabTropa != null ? e.prefabTropa.GetComponent<Tropa>() : null;
+            string nombre = tropa != null ? NombreVisible(tropa.tipo) : "tropa";
+
+            // En modo prueba el edificio no cobra nada
+            int m = e.modoPrueba ? 0 : e.costeMadera;
+            int p = e.modoPrueba ? 0 : e.costePiedra;
+            int o = e.modoPrueba ? 0 : e.costeOro;
+
+            ConfigurarBotonReclutar(BotonReclutarDe(PanelDeEdificio(e)), nombre, m, p, o, castillo);
+        }
+    }
+
+    void ConfigurarBotonReclutar(Button boton, string nombre, int madera, int piedra, int oro, BaseMilitar castillo)
+    {
+        if (boton == null) return;
+
+        bool hayHueco = castillo.poblacionActual < castillo.poblacionMaxima;
+        bool hayRecursos = castillo.madera >= madera && castillo.piedra >= piedra && castillo.oro >= oro;
+
+        TextMeshProUGUI texto = boton.GetComponentInChildren<TextMeshProUGUI>(true);
+        if (texto != null)
+        {
+            if (!coloresOriginales.ContainsKey(texto)) coloresOriginales[texto] = texto.color;
+
+            string t = "Reclutar " + nombre + "\n" + (hayHueco ? TextoCoste(madera, piedra, oro) : "Sin población");
+
+            texto.text = t;
+            texto.color = (hayHueco && hayRecursos) ? coloresOriginales[texto] : colorFalta;
+        }
+
+        boton.interactable = hayHueco && hayRecursos;
+    }
+
+    // "30 madera · 15 piedra · 5 oro" (solo lo que cuesta algo)
+    static string TextoCoste(int madera, int piedra, int oro)
+    {
+        List<string> partes = new List<string>();
+        if (madera > 0) partes.Add(madera + " madera");
+        if (piedra > 0) partes.Add(piedra + " piedra");
+        if (oro > 0) partes.Add(oro + " oro");
+        return partes.Count > 0 ? string.Join("  ·  ", partes) : "Gratis";
+    }
+
+    GameObject PanelDeEdificio(EdificioReclutamiento edificio)
+    {
+        switch (edificio.nombreEdificio)
+        {
+            case "Campamento Minero": return panelCampamentoMinero;
+            case "Galeria de Tiro":   return panelGaleriaTiro;
+            case "Gremio Comercial":  return panelGremioComercial;
+            case "Coliseo":           return panelColiseo;
+            default:                  return null;
+        }
+    }
+
+    // El botón del panel que llama a BotonReclutarTropaEnEdificio
+    static Button BotonReclutarDe(GameObject panel)
+    {
+        if (panel == null) return null;
+        foreach (Button b in panel.GetComponentsInChildren<Button>(true))
+        {
+            for (int i = 0; i < b.onClick.GetPersistentEventCount(); i++)
+                if (b.onClick.GetPersistentMethodName(i) == nameof(BotonReclutarTropaEnEdificio)) return b;
+        }
+        return null;
     }
 }

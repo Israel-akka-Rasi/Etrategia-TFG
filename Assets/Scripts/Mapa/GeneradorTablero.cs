@@ -41,6 +41,10 @@ public class GeneradorTablero : MonoBehaviour
 
     [Header("Edificios y Recursos Únicos")]
     public GameObject prefabMina;
+    // Con la arena, el prefab de cada castillo depende de QUIÉN lo controla, no
+    // de su color: el azul trae las unidades que obedecen órdenes (las del
+    // agente) y el rojo trae la IA programada y sus recolectores autónomos.
+    // El color de cada bando se aplica después (ColorEquipo).
     public GameObject prefabBaseAzul;
     public GameObject prefabBaseRoja;
 
@@ -94,7 +98,12 @@ public class GeneradorTablero : MonoBehaviour
         posicionesBases.Clear();
         int intentos = 0; 
         
-        while (posicionesBases.Count < cantidadBases && intentos < 1000)
+        // Sin configuración de arena: las bases del Inspector (como siempre).
+        // Con ella: una por bando. Con 2 bandos el mapa sale idéntico al de los
+        // entrenamientos anteriores, porque el azar se consume en el mismo orden.
+        int numeroBases = ConfigArena.Personalizada ? ConfigArena.NumeroBandos : cantidadBases;
+
+        while (posicionesBases.Count < numeroBases && intentos < 1000)
         {
             int randX = Random.Range(6, anchoMapa - 6);
             int randZ = Random.Range(6, altoMapa - 6);
@@ -150,6 +159,7 @@ public class GeneradorTablero : MonoBehaviour
 
                 int tipoSuelo = 1; 
                 int adornoElegido = 0; 
+                int equipoBase = -1;
 
                 bool esCentroBase;
                 int idBase;
@@ -161,7 +171,8 @@ public class GeneradorTablero : MonoBehaviour
                 }
                 else if (esCentroBase)
                 {
-                    adornoElegido = (idBase == 0) ? 4 : 5; 
+                    adornoElegido = 4; // castillo
+                    equipoBase = idBase; // la base i es la del equipo i
                 }
                 else if (zonaProtegida)
                 {
@@ -207,8 +218,7 @@ public class GeneradorTablero : MonoBehaviour
                             prefabAdornoFinal = prefabsMontañas[Random.Range(0, prefabsMontañas.Length)];
                         break;
                     case 3: prefabAdornoFinal = prefabMina; break;
-                    case 4: prefabAdornoFinal = prefabBaseAzul; break;
-                    case 5: prefabAdornoFinal = prefabBaseRoja; break;
+                    case 4: prefabAdornoFinal = PrefabBase(equipoBase); break;
                     case 6: 
                         if (prefabsArboles.Length > 0) 
                             prefabAdornoFinal = prefabsArboles[Random.Range(0, prefabsArboles.Length)];
@@ -223,9 +233,11 @@ public class GeneradorTablero : MonoBehaviour
                 if (prefabAdornoFinal != null)
                 {
                     // AQUÍ ESTÁ EL CAMBIO CLAVE: baldosa.transform
-                    Instantiate(prefabAdornoFinal, posicion, prefabAdornoFinal.transform.rotation, baldosa.transform);
+                    GameObject adorno = Instantiate(prefabAdornoFinal, posicion, prefabAdornoFinal.transform.rotation, baldosa.transform);
 
-                    if (adornoElegido == 4) 
+                    if (adornoElegido == 4) PrepararBase(adorno, equipoBase);
+
+                    if (adornoElegido == 4 && equipoBase == 0) 
                     {
                         // Solo el área que ve el jugador controla la cámara; las demás
                         // entrenan de fondo y no deben pelearse por ella.
@@ -240,6 +252,36 @@ public class GeneradorTablero : MonoBehaviour
                     }
                 }
             }
+        }
+    }
+
+    // Prefab del castillo del equipo k: el azul si lo controla un agente o el
+    // jugador, el rojo (con su IA) si lo controla la IA programada. Sin configuración de
+    // arena, como siempre: azul el 0 y rojo el resto.
+    GameObject PrefabBase(int equipo)
+    {
+        if (!ConfigArena.Personalizada) return (equipo == 0) ? prefabBaseAzul : prefabBaseRoja;
+        return ConfigArena.Control(equipo) == ControlBando.IA ? prefabBaseRoja : prefabBaseAzul;
+    }
+
+    // Asigna el equipo al castillo recién creado (antes de su Start, que es
+    // cuando crea su leñador inicial) y le pone el color de su bando si el
+    // prefab traía otro. La IA solo funciona en los bandos que controla.
+    void PrepararBase(GameObject objeto, int equipo)
+    {
+        BaseMilitar castillo = objeto.GetComponentInChildren<BaseMilitar>(true);
+        if (castillo == null) return;
+
+        if (castillo.equipo != equipo)
+        {
+            castillo.equipo = equipo;
+            ColorEquipo.Aplicar(objeto, equipo);
+        }
+
+        if (ConfigArena.Personalizada)
+        {
+            IAEnemiga ia = objeto.GetComponentInChildren<IAEnemiga>(true);
+            if (ia != null) ia.enabled = ConfigArena.Control(equipo) == ControlBando.IA;
         }
     }
 }

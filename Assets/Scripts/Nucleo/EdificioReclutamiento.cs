@@ -43,7 +43,12 @@ public class EdificioReclutamiento : MonoBehaviour
     public void AsignarCastillo(BaseMilitar castillo)
     {
         miCastillo = castillo;
-        if (miCastillo != null) equipo = miCastillo.equipo;
+        if (miCastillo == null) return;
+
+        // Con la arena, el mismo prefab de edificio puede pertenecer a otro bando
+        // distinto del suyo de serie: se le pone el color de su dueño.
+        if (equipo != miCastillo.equipo) ColorEquipo.Aplicar(gameObject, miCastillo.equipo);
+        equipo = miCastillo.equipo;
     }
 
     // Área (partida) a la que pertenece este edificio
@@ -213,7 +218,7 @@ public class EdificioReclutamiento : MonoBehaviour
         // 3. Sumamos población, refrescamos UI y spawneamos
         miCastillo.poblacionActual++;
         miCastillo.ActualizarTextosUI();
-        GameObject nuevaTropa = SpawnUtils.SpawnConDesplazamiento(prefabTropa, puntoSpawn, 1.5f);
+        GameObject nuevaTropa = SpawnUtils.SpawnConDesplazamiento(prefabTropa, puntoSpawn, 1.5f, miCastillo.equipo);
 
         // 4. Si es un recolector autónomo (IA), le decimos que entregue a NUESTRO castillo
         if (nuevaTropa != null)

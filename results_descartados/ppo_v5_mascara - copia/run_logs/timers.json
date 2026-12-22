@@ -1,0 +1,944 @@
+{
+    "name": "root",
+    "gauges": {
+        "AgenteRTS.Policy.Entropy.mean": {
+            "value": 0.5899320840835571,
+            "min": 0.560293436050415,
+            "max": 2.022045850753784,
+            "count": 50
+        },
+        "AgenteRTS.Policy.Entropy.sum": {
+            "value": 5887.5224609375,
+            "min": 5508.169921875,
+            "max": 20893.5234375,
+            "count": 50
+        },
+        "AgenteRTS.Environment.EpisodeLength.mean": {
+            "value": 438.5652173913044,
+            "min": 31.10576923076923,
+            "max": 526.695652173913,
+            "count": 50
+        },
+        "AgenteRTS.Environment.EpisodeLength.sum": {
+            "value": 10087.0,
+            "min": 8309.0,
+            "max": 12413.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaVictoria.mean": {
+            "value": 0.8695652173913043,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaVictoria.sum": {
+            "value": 20.0,
+            "min": 0.0,
+            "max": 24.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaEmpate.mean": {
+            "value": 0.08695652173913043,
+            "min": 0.0,
+            "max": 0.65,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaEmpate.sum": {
+            "value": 2.0,
+            "min": 0.0,
+            "max": 13.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaRuina.mean": {
+            "value": 0.043478260869565216,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaRuina.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 312.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaDerrotaCombate.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.875,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaDerrotaCombate.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 28.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.RecursosIngresados.mean": {
+            "value": 1624.391304347826,
+            "min": 33.14102564102564,
+            "max": 2068.391304347826,
+            "count": 50
+        },
+        "AgenteRTS.Juego.RecursosIngresados.sum": {
+            "value": 37361.0,
+            "min": 10340.0,
+            "max": 54664.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.NivelMaximo.mean": {
+            "value": 2.0434782608695654,
+            "min": 1.5169491525423728,
+            "max": 2.857142857142857,
+            "count": 50
+        },
+        "AgenteRTS.Juego.NivelMaximo.sum": {
+            "value": 47.0,
+            "min": 38.0,
+            "max": 501.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.EdificiosConstruidos.mean": {
+            "value": 5.391304347826087,
+            "min": 0.34294871794871795,
+            "max": 16.045454545454547,
+            "count": 50
+        },
+        "AgenteRTS.Juego.EdificiosConstruidos.sum": {
+            "value": 124.0,
+            "min": 69.0,
+            "max": 450.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.UnidadesPerdidas.mean": {
+            "value": 22.608695652173914,
+            "min": 4.176282051282051,
+            "max": 42.7,
+            "count": 50
+        },
+        "AgenteRTS.Juego.UnidadesPerdidas.sum": {
+            "value": 520.0,
+            "min": 439.0,
+            "max": 1352.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.AtaquesLanzados.mean": {
+            "value": 136.56521739130434,
+            "min": 2.0641025641025643,
+            "max": 136.56521739130434,
+            "count": 50
+        },
+        "AgenteRTS.Juego.AtaquesLanzados.sum": {
+            "value": 3141.0,
+            "min": 644.0,
+            "max": 3141.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.DanoInfligidoCastillo.mean": {
+            "value": 0.8698260869587893,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.DanoInfligidoCastillo.sum": {
+            "value": 20.006000000052154,
+            "min": 0.0,
+            "max": 24.287999987602234,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaAccionesInvalidas.mean": {
+            "value": 8.021819445749988e-05,
+            "min": 0.0,
+            "max": 0.10018911630946345,
+            "count": 50
+        },
+        "AgenteRTS.Juego.TasaAccionesInvalidas.sum": {
+            "value": 0.0018450184725224972,
+            "min": 0.0,
+            "max": 2.8052952566649765,
+            "count": 50
+        },
+        "AgenteRTS.Juego.RecolectoresMaximo.mean": {
+            "value": 12.0,
+            "min": 2.125,
+            "max": 12.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.RecolectoresMaximo.sum": {
+            "value": 276.0,
+            "min": 215.0,
+            "max": 663.0,
+            "count": 50
+        },
+        "AgenteRTS.Juego.FraccionConOciosos.mean": {
+            "value": 0.03192964447257311,
+            "min": 0.027387603226563206,
+            "max": 0.5572735799823777,
+            "count": 50
+        },
+        "AgenteRTS.Juego.FraccionConOciosos.sum": {
+            "value": 0.7343818228691816,
+            "min": 0.5505644269287586,
+            "max": 152.09691856615245,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.00_NoHacerNada.mean": {
+            "value": 0.44717488988586096,
+            "min": 0.1726674006453582,
+            "max": 0.5751258283853531,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.00_NoHacerNada.sum": {
+            "value": 10.285022467374802,
+            "min": 6.236609503626823,
+            "max": 65.27511103451252,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.00_NoHacerNada.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.00_NoHacerNada.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.01_ReclutarLenador.mean": {
+            "value": 0.026920783373972645,
+            "min": 0.023628438087670428,
+            "max": 0.08477383066350833,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.01_ReclutarLenador.sum": {
+            "value": 0.6191780176013708,
+            "min": 0.4489403236657381,
+            "max": 26.4494351670146,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.01_ReclutarLenador.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.01_ReclutarLenador.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.02_ReclutarCaballero.mean": {
+            "value": 0.12372331904328387,
+            "min": 0.0551415794830331,
+            "max": 0.15408981529374918,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.02_ReclutarCaballero.sum": {
+            "value": 2.845636337995529,
+            "min": 2.1501821987330914,
+            "max": 20.23816018551588,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.02_ReclutarCaballero.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.02_ReclutarCaballero.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.03_ReclutarMinero.mean": {
+            "value": 0.0004281684169140847,
+            "min": 0.0,
+            "max": 0.02240978658110613,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.03_ReclutarMinero.sum": {
+            "value": 0.009847873589023948,
+            "min": 0.0,
+            "max": 2.552300915122032,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.04_ReclutarArquero.mean": {
+            "value": 0.0002651113368894743,
+            "min": 0.0,
+            "max": 0.012364884117437948,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.04_ReclutarArquero.sum": {
+            "value": 0.006097560748457909,
+            "min": 0.0,
+            "max": 0.38331140764057636,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.05_ReclutarTesorero.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0002688171962896983,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.05_ReclutarTesorero.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.008488964289426804,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.06_ReclutarGladiador.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.06_ReclutarGladiador.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.07_ConstruirCampamento.mean": {
+            "value": 0.011890782347029966,
+            "min": 0.0064581771010248845,
+            "max": 0.13031812264983142,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.07_ConstruirCampamento.sum": {
+            "value": 0.2734879939816892,
+            "min": 0.18696099240332842,
+            "max": 6.519105800427496,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.07_ConstruirCampamento.mean": {
+            "value": 0.004347826151744179,
+            "min": 0.0,
+            "max": 0.5542900343736012,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.07_ConstruirCampamento.sum": {
+            "value": 0.10000000149011612,
+            "min": 0.0,
+            "max": 16.62870103120804,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.08_ConstruirGaleria.mean": {
+            "value": 8.837044562982476e-05,
+            "min": 0.0,
+            "max": 0.014831669597576062,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.08_ConstruirGaleria.sum": {
+            "value": 0.0020325202494859695,
+            "min": 0.0,
+            "max": 0.44495008792728186,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.09_ConstruirGremio.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.002417575102299452,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.09_ConstruirGremio.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.07252725306898355,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.10_ConstruirColiseo.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0016977929256179116,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.10_ConstruirColiseo.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.037351444363594055,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.11_MejorarCastillo.mean": {
+            "value": 0.002465785212774316,
+            "min": 0.002077369521813173,
+            "max": 0.021493436937303975,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.11_MejorarCastillo.sum": {
+            "value": 0.05671305989380926,
+            "min": 0.03947002091445029,
+            "max": 6.70595232443884,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.12_AsignarRecolectores.mean": {
+            "value": 0.014504363881828993,
+            "min": 0.011472641833518682,
+            "max": 0.08461416041588082,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.12_AsignarRecolectores.sum": {
+            "value": 0.3336003692820668,
+            "min": 0.21798019483685493,
+            "max": 25.24730420857668,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.12_AsignarRecolectores.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.12_AsignarRecolectores.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.13_ReplegarRecolectores.mean": {
+            "value": 0.0010712145746726057,
+            "min": 0.00031045849789820964,
+            "max": 0.12878860403799405,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.13_ReplegarRecolectores.sum": {
+            "value": 0.02463793521746993,
+            "min": 0.006519628455862403,
+            "max": 36.923367355018854,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.13_ReplegarRecolectores.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.13_ReplegarRecolectores.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.14_LicenciarRecolector.mean": {
+            "value": 0.02272695753439937,
+            "min": 0.004353190604079928,
+            "max": 0.13619737034568039,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.14_LicenciarRecolector.sum": {
+            "value": 0.5227200232911855,
+            "min": 0.07835743087343872,
+            "max": 42.49357954785228,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.14_LicenciarRecolector.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.14_LicenciarRecolector.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.15_LicenciarSoldado.mean": {
+            "value": 0.003646507717507041,
+            "min": 0.0018844350512760382,
+            "max": 0.06487716137127457,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.15_LicenciarSoldado.sum": {
+            "value": 0.08386967750266194,
+            "min": 0.033919830922968686,
+            "max": 19.98278395459056,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.15_LicenciarSoldado.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.15_LicenciarSoldado.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.16_AtacarBaseEnemiga.mean": {
+            "value": 0.3003367496573407,
+            "min": 0.05880525171195563,
+            "max": 0.3003367496573407,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.16_AtacarBaseEnemiga.sum": {
+            "value": 6.9077452421188354,
+            "min": 2.1424351409077644,
+            "max": 18.347238534130156,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.16_AtacarBaseEnemiga.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.16_AtacarBaseEnemiga.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.17_AsaltarRecolectoresEnemigos.mean": {
+            "value": 0.02390275685035664,
+            "min": 0.021369674087812502,
+            "max": 0.11039179991930723,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.17_AsaltarRecolectoresEnemigos.sum": {
+            "value": 0.5497634075582027,
+            "min": 0.5042084595188498,
+            "max": 17.18751683179289,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.18_DefenderBase.mean": {
+            "value": 0.016358284704873095,
+            "min": 0.006841858952409691,
+            "max": 0.0883418165945581,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.18_DefenderBase.sum": {
+            "value": 0.3762405482120812,
+            "min": 0.12315346114337444,
+            "max": 18.663734044879675,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.18_DefenderBase.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.18_DefenderBase.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.19_ProtegerRecolectores.mean": {
+            "value": 0.004495958129510931,
+            "min": 0.0023289553521733198,
+            "max": 0.05507059205247431,
+            "count": 50
+        },
+        "AgenteRTS.Acciones.19_ProtegerRecolectores.sum": {
+            "value": 0.10340703697875142,
+            "min": 0.04652075096964836,
+            "max": 6.441237049177289,
+            "count": 50
+        },
+        "AgenteRTS.Step.mean": {
+            "value": 499984.0,
+            "min": 9981.0,
+            "max": 499984.0,
+            "count": 50
+        },
+        "AgenteRTS.Step.sum": {
+            "value": 499984.0,
+            "min": 9981.0,
+            "max": 499984.0,
+            "count": 50
+        },
+        "AgenteRTS.Policy.ExtrinsicValueEstimate.mean": {
+            "value": 0.8233153820037842,
+            "min": -1.7272570133209229,
+            "max": 0.9479349255561829,
+            "count": 50
+        },
+        "AgenteRTS.Policy.ExtrinsicValueEstimate.sum": {
+            "value": 74.92169952392578,
+            "min": -332.8326416015625,
+            "max": 87.21001434326172,
+            "count": 50
+        },
+        "AgenteRTS.Environment.CumulativeReward.mean": {
+            "value": 1.7649130893304297,
+            "min": -2.0090783701546617,
+            "max": 2.1161429001506242,
+            "count": 50
+        },
+        "AgenteRTS.Environment.CumulativeReward.sum": {
+            "value": 40.59300105459988,
+            "min": -617.3742395546287,
+            "max": 52.91800124570727,
+            "count": 50
+        },
+        "AgenteRTS.Policy.ExtrinsicReward.mean": {
+            "value": 1.7649130893304297,
+            "min": -2.0090783701546617,
+            "max": 2.1161429001506242,
+            "count": 50
+        },
+        "AgenteRTS.Policy.ExtrinsicReward.sum": {
+            "value": 40.59300105459988,
+            "min": -617.3742395546287,
+            "max": 52.91800124570727,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.11_MejorarCastillo.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.11_MejorarCastillo.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.17_AsaltarRecolectoresEnemigos.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.17_AsaltarRecolectoresEnemigos.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.19_ProtegerRecolectores.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.19_ProtegerRecolectores.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.03_ReclutarMinero.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 48
+        },
+        "AgenteRTS.AccionesInvalidas.03_ReclutarMinero.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 48
+        },
+        "AgenteRTS.Losses.PolicyLoss.mean": {
+            "value": 0.04980345777585171,
+            "min": 0.04091795198716379,
+            "max": 0.05638053185490814,
+            "count": 50
+        },
+        "AgenteRTS.Losses.PolicyLoss.sum": {
+            "value": 0.14941037332755513,
+            "min": 0.08183590397432758,
+            "max": 0.1563697764455962,
+            "count": 50
+        },
+        "AgenteRTS.Losses.ValueLoss.mean": {
+            "value": 0.014798082572977163,
+            "min": 0.005346804328534442,
+            "max": 0.31138027117898065,
+            "count": 50
+        },
+        "AgenteRTS.Losses.ValueLoss.sum": {
+            "value": 0.04439424771893149,
+            "min": 0.010693608657068884,
+            "max": 0.6227605423579613,
+            "count": 50
+        },
+        "AgenteRTS.Policy.LearningRate.mean": {
+            "value": 3.0150989950000004e-06,
+            "min": 3.0150989950000004e-06,
+            "max": 0.00029629470123509994,
+            "count": 50
+        },
+        "AgenteRTS.Policy.LearningRate.sum": {
+            "value": 9.045296985000002e-06,
+            "min": 9.045296985000002e-06,
+            "max": 0.0008552922149026,
+            "count": 50
+        },
+        "AgenteRTS.Policy.Epsilon.mean": {
+            "value": 0.101005,
+            "min": 0.101005,
+            "max": 0.1987649,
+            "count": 50
+        },
+        "AgenteRTS.Policy.Epsilon.sum": {
+            "value": 0.303015,
+            "min": 0.206162,
+            "max": 0.5850974,
+            "count": 50
+        },
+        "AgenteRTS.Policy.Beta.mean": {
+            "value": 0.00011039950000000003,
+            "min": 0.00011039950000000003,
+            "max": 0.00987661351,
+            "count": 50
+        },
+        "AgenteRTS.Policy.Beta.sum": {
+            "value": 0.0003311985000000001,
+            "min": 0.0003311985000000001,
+            "max": 0.02851123026,
+            "count": 50
+        },
+        "AgenteRTS.IsTraining.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 50
+        },
+        "AgenteRTS.IsTraining.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 50
+        },
+        "AgenteRTS.AccionesInvalidas.08_ConstruirGaleria.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.875,
+            "count": 38
+        },
+        "AgenteRTS.AccionesInvalidas.08_ConstruirGaleria.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 11.380383342504501,
+            "count": 38
+        },
+        "AgenteRTS.AccionesInvalidas.05_ReclutarTesorero.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 7
+        },
+        "AgenteRTS.AccionesInvalidas.05_ReclutarTesorero.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 7
+        },
+        "AgenteRTS.AccionesInvalidas.09_ConstruirGremio.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 26
+        },
+        "AgenteRTS.AccionesInvalidas.09_ConstruirGremio.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 5.916666686534882,
+            "count": 26
+        },
+        "AgenteRTS.AccionesInvalidas.04_ReclutarArquero.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 31
+        },
+        "AgenteRTS.AccionesInvalidas.04_ReclutarArquero.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 31
+        },
+        "AgenteRTS.AccionesInvalidas.10_ConstruirColiseo.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 2
+        },
+        "AgenteRTS.AccionesInvalidas.10_ConstruirColiseo.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 2
+        }
+    },
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1790439753",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\israe\\Estrategia-TFG\\venv-mlagents\\Scripts\\mlagents-learn config_ppo_gamma998.yaml --env=Builds/Entrenamiento/Estrategia-TFG --no-graphics --time-scale=20 --capture-frame-rate=300 --num-envs=4 --seed=1 --run-id=ppo_v5_mascara",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.1+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1790443877"
+    },
+    "total": 4124.4651916,
+    "count": 1,
+    "self": 2.0268779000034556,
+    "children": {
+        "run_training.setup": {
+            "total": 0.319358499997179,
+            "count": 1,
+            "self": 0.319358499997179
+        },
+        "TrainerController.start_learning": {
+            "total": 4122.1189552,
+            "count": 1,
+            "self": 3.8382798998063663,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 23.39950659999886,
+                    "count": 1,
+                    "self": 23.39950659999886
+                },
+                "TrainerController.advance": {
+                    "total": 4094.8368241001954,
+                    "count": 124605,
+                    "self": 3.58546770002431,
+                    "children": {
+                        "env_step": {
+                            "total": 3938.4771191998952,
+                            "count": 124605,
+                            "self": 3692.490362599754,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 243.48898149994056,
+                                    "count": 127050,
+                                    "self": 13.944171199436823,
+                                    "children": {
+                                        "TorchPolicy.evaluate": {
+                                            "total": 229.54481030050374,
+                                            "count": 125267,
+                                            "self": 229.54481030050374
+                                        }
+                                    }
+                                },
+                                "workers": {
+                                    "total": 2.49777510020067,
+                                    "count": 124605,
+                                    "self": 0.0,
+                                    "children": {
+                                        "worker_root": {
+                                            "total": 16394.04707919949,
+                                            "count": 127047,
+                                            "is_parallel": true,
+                                            "self": 937.4259368998974,
+                                            "children": {
+                                                "steps_from_proto": {
+                                                    "total": 0.0019075999953201972,
+                                                    "count": 4,
+                                                    "is_parallel": true,
+                                                    "self": 0.0010993999749189243,
+                                                    "children": {
+                                                        "_process_rank_one_or_two_observation": {
+                                                            "total": 0.0008082000204012729,
+                                                            "count": 8,
+                                                            "is_parallel": true,
+                                                            "self": 0.0008082000204012729
+                                                        }
+                                                    }
+                                                },
+                                                "UnityEnvironment.step": {
+                                                    "total": 15456.619234699596,
+                                                    "count": 127047,
+                                                    "is_parallel": true,
+                                                    "self": 17.58904979844374,
+                                                    "children": {
+                                                        "UnityEnvironment._generate_step_input": {
+                                                            "total": 19.00130519879167,
+                                                            "count": 127047,
+                                                            "is_parallel": true,
+                                                            "self": 19.00130519879167
+                                                        },
+                                                        "communicator.exchange": {
+                                                            "total": 15372.74192430079,
+                                                            "count": 127047,
+                                                            "is_parallel": true,
+                                                            "self": 15372.74192430079
+                                                        },
+                                                        "steps_from_proto": {
+                                                            "total": 47.286955401570594,
+                                                            "count": 127047,
+                                                            "is_parallel": true,
+                                                            "self": 26.27201630199852,
+                                                            "children": {
+                                                                "_process_rank_one_or_two_observation": {
+                                                                    "total": 21.014939099572075,
+                                                                    "count": 254094,
+                                                                    "is_parallel": true,
+                                                                    "self": 21.014939099572075
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "trainer_advance": {
+                            "total": 152.77423720027582,
+                            "count": 124605,
+                            "self": 5.352586901950417,
+                            "children": {
+                                "process_trajectory": {
+                                    "total": 47.42346279836784,
+                                    "count": 124605,
+                                    "self": 46.901423998366226,
+                                    "children": {
+                                        "RLTrainer._checkpoint": {
+                                            "total": 0.5220388000016101,
+                                            "count": 10,
+                                            "self": 0.5220388000016101
+                                        }
+                                    }
+                                },
+                                "_update_policy": {
+                                    "total": 99.99818749995757,
+                                    "count": 120,
+                                    "self": 51.77680320004583,
+                                    "children": {
+                                        "TorchPPOOptimizer.update": {
+                                            "total": 48.22138429991173,
+                                            "count": 5760,
+                                            "self": 48.22138429991173
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 5.999972927384079e-07,
+                    "count": 1,
+                    "self": 5.999972927384079e-07
+                },
+                "TrainerController._save_models": {
+                    "total": 0.044344000001729,
+                    "count": 1,
+                    "self": 0.0011202000023331493,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.04322379999939585,
+                            "count": 1,
+                            "self": 0.04322379999939585
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

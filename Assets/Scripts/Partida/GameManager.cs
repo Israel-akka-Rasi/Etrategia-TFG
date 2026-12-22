@@ -15,6 +15,11 @@ public class GameManager : MonoBehaviour
     public GameObject panelFinJuego;
     public TextMeshProUGUI textoResultado;
 
+    // Colores del cartel, a juego con el tema de la interfaz (piedra y hierro)
+    public Color colorVictoria = new Color(0.89f, 0.71f, 0.33f); // dorado
+    public Color colorDerrota = new Color(0.85f, 0.35f, 0.30f);  // granate claro
+    public Color colorEmpate = new Color(0.91f, 0.84f, 0.67f);   // crema
+
     // Evita que el final se gestione varias veces en la misma partida
     private bool partidaTerminada = false;
 
@@ -46,7 +51,7 @@ public class GameManager : MonoBehaviour
         if (textoResultado != null)
         {
             textoResultado.text = "¡EMPATE!";
-            textoResultado.color = Color.yellow;
+            textoResultado.color = colorEmpate;
         }
 
         Time.timeScale = 0f;
@@ -72,12 +77,12 @@ public class GameManager : MonoBehaviour
         if (equipoDerrotado == 1) // Perdió el rojo => ganas tú
         {
             textoResultado.text = "¡VICTORIA!";
-            textoResultado.color = Color.green;
+            textoResultado.color = colorVictoria;
         }
         else // Perdió el azul => pierdes tú
         {
             textoResultado.text = "¡DERROTA!";
-            textoResultado.color = Color.red;
+            textoResultado.color = colorDerrota;
         }
 
         Time.timeScale = 0f; // Congelamos el juego

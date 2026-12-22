@@ -1,0 +1,1689 @@
+Mono path[0] = 'C:/Users/israe/Estrategia-TFG/Builds/Entrenamiento/Estrategia-TFG_Data/Managed'
+Mono config path = 'C:/Users/israe/Estrategia-TFG/Builds/Entrenamiento/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Users/israe/Estrategia-TFG/Builds/Entrenamiento/Estrategia-TFG_Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.404 seconds
+- Finished resetting the current domain, in  0.006 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+UnloadTime: 1.066700 ms
+ARENA config: bandos agente,agente | etiquetas PPO_s3,SAC_s1 | empate = derrota | csv C:\Users\israe\Estrategia-TFG\arena_resultados\1v1\1v1_PPO_s3_vs_SAC_s1.csv
+Registered Communicator in Agent.
+[A2] AreaPartida: 2 agente(s) preparados (agente,agente).
+[A1] AreaPartida: 2 agente(s) preparados (agente,agente).
+[A3] AreaPartida: 2 agente(s) preparados (agente,agente).
+[A0] AreaPartida: 2 agente(s) preparados (agente,agente).
+NavMesh: 100 iteraciones de rutas por fotograma.
+RegistroLog: guardando en C:\Users\israe\Estrategia-TFG\Builds\Entrenamiento\Logs\log_partida_20261203_154235.txt
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 4
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+Leñador(Clone) entrega 10 de Madera al castillo.
+[A0] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 34,7s
+[A0] ARENA | partida 1 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@34.7:ruina; | salud 1:1868;0:2000; | duracion 34.7
+AgenteRL [Area_0] VICTORIA | 34 pasos | recompensa 1,045 | inválidas 0 % | recolectores máx 1, con ociosos 18 % | recursos 58, nivel 1, edificios 0, ataques 12, bajas 0 | acciones (válidas/elegidas): 0.NoHacerNada 9/9; 2.ReclutarCaballero 7/7; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 12/12; 17.AsaltarRecolectoresEnemigos 5/5; | control población: unidades máx 8, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_0] RUINA | 34 pasos | recompensa -2,063 | inválidas 0 % | recolectores máx 3, con ociosos 32 % | recursos 100, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 19/19; 1.ReclutarLenador 11/11; 12.AsignarRecolectores 4/4; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 1)...
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+[A1] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 41,8s
+[A1] ARENA | partida 1 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@41.8:ruina; | salud 0:2000;1:2000; | duracion 41.8
+AgenteRL [Area_1] VICTORIA | 41 pasos | recompensa 1,012 | inválidas 0 % | recolectores máx 1, con ociosos 20 % | recursos 58, nivel 1, edificios 0, ataques 18, bajas 0 | acciones (válidas/elegidas): 0.NoHacerNada 8/8; 2.ReclutarCaballero 7/7; 12.AsignarRecolectores 2/2; 13.ReplegarRecolectores 1/1; 16.AtacarBaseEnemiga 18/18; 17.AsaltarRecolectoresEnemigos 5/5; | control población: unidades máx 8, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_1] RUINA | 41 pasos | recompensa -2,024 | inválidas 0 % | recolectores máx 3, con ociosos 20 % | recursos 80, nivel 1, edificios 0, ataques 0, bajas 4 | acciones (válidas/elegidas): 0.NoHacerNada 27/27; 1.ReclutarLenador 8/8; 12.AsignarRecolectores 6/6; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 1)...
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+[A3] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 42,8s
+[A3] ARENA | partida 1 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@42.8:ruina; | salud 1:1964;0:2000; | duracion 42.8
+AgenteRL [Area_3] VICTORIA | 42 pasos | recompensa 1,021 | inválidas 0 % | recolectores máx 1, con ociosos 12 % | recursos 58, nivel 1, edificios 0, ataques 15, bajas 0 | acciones (válidas/elegidas): 0.NoHacerNada 14/14; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 15/15; 17.AsaltarRecolectoresEnemigos 4/4; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_3] RUINA | 42 pasos | recompensa -2,039 | inválidas 0 % | recolectores máx 3, con ociosos 26 % | recursos 100, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 29/29; 1.ReclutarLenador 10/10; 12.AsignarRecolectores 3/3; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 1)...
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: 88
+Licenciado Caballero. Devuelto M:6 P:0 O:0
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -32
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 4
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+[A2] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 58,1s
+[A2] ARENA | partida 1 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@58.1:ruina; | salud 0:2000;1:2000; | duracion 58.1
+AgenteRL [Area_2] VICTORIA | 57 pasos | recompensa 1,012 | inválidas 0 % | recolectores máx 1, con ociosos 12 % | recursos 58, nivel 1, edificios 0, ataques 26, bajas 0 | acciones (válidas/elegidas): 0.NoHacerNada 13/13; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 3/3; 13.ReplegarRecolectores 2/2; 16.AtacarBaseEnemiga 26/26; 17.AsaltarRecolectoresEnemigos 5/5; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_2] RUINA | 57 pasos | recompensa -2,030 | inválidas 0 % | recolectores máx 3, con ociosos 18 % | recursos 100, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 40/40; 1.ReclutarLenador 9/9; 2.ReclutarCaballero 1/1; 12.AsignarRecolectores 6/6; 15.LicenciarSoldado 1/1; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 1)...
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+[A0] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 28,5s
+[A0] ARENA | partida 2 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@28.5:ruina; | salud 1:1892;0:2000; | duracion 28.5
+AgenteRL [Area_0] VICTORIA | 28 pasos | recompensa 0,959 | inválidas 0 % | recolectores máx 1, con ociosos 4 % | recursos 10, nivel 1, edificios 0, ataques 14, bajas 7 | acciones (válidas/elegidas): 0.NoHacerNada 5/5; 2.ReclutarCaballero 6/6; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 14/14; 17.AsaltarRecolectoresEnemigos 2/2; | control población: unidades máx 7, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_0] RUINA | 28 pasos | recompensa -2,071 | inválidas 0 % | recolectores máx 3, con ociosos 36 % | recursos 30, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 15/15; 1.ReclutarLenador 10/10; 12.AsignarRecolectores 3/3; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 2)...
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -32
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -32
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -44
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -56
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+[A3] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 45,9s
+[A3] ARENA | partida 2 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@45.9:ruina; | salud 1:1988;0:2000; | duracion 45.9
+AgenteRL [Area_3] VICTORIA | 45 pasos | recompensa 0,925 | inválidas 0 % | recolectores máx 1, con ociosos 11 % | recursos 10, nivel 1, edificios 0, ataques 21, bajas 8 | acciones (válidas/elegidas): 0.NoHacerNada 8/8; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 21/21; 17.AsaltarRecolectoresEnemigos 7/7; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_3] RUINA | 45 pasos | recompensa -2,053 | inválidas 0 % | recolectores máx 3, con ociosos 27 % | recursos 50, nivel 1, edificios 0, ataques 0, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 30/30; 1.ReclutarLenador 12/12; 12.AsignarRecolectores 3/3; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 2)...
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+[A1] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 47,9s
+[A1] ARENA | partida 2 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@47.9:ruina; | salud 0:2000;1:2000; | duracion 47.9
+AgenteRL [Area_1] VICTORIA | 47 pasos | recompensa 0,932 | inválidas 0 % | recolectores máx 1, con ociosos 9 % | recursos 10, nivel 1, edificios 0, ataques 18, bajas 7 | acciones (válidas/elegidas): 0.NoHacerNada 18/18; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 18/18; 17.AsaltarRecolectoresEnemigos 2/2; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_1] RUINA | 47 pasos | recompensa -2,026 | inválidas 0 % | recolectores máx 3, con ociosos 19 % | recursos 20, nivel 1, edificios 0, ataques 0, bajas 3 | acciones (válidas/elegidas): 0.NoHacerNada 32/32; 1.ReclutarLenador 8/8; 12.AsignarRecolectores 6/6; 13.ReplegarRecolectores 1/1; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 2)...
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -32
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -44
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -56
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+[A0] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 31,6s
+[A0] ARENA | partida 3 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@31.6:ruina; | salud 1:1880;0:2000; | duracion 31.6
+AgenteRL [Area_0] VICTORIA | 31 pasos | recompensa 0,972 | inválidas 0 % | recolectores máx 1, con ociosos 13 % | recursos 10, nivel 1, edificios 0, ataques 11, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 9/9; 2.ReclutarCaballero 6/6; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 11/11; 17.AsaltarRecolectoresEnemigos 3/3; 19.ProtegerRecolectores 1/1; | control población: unidades máx 7, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_0] RUINA | 31 pasos | recompensa -2,064 | inválidas 0 % | recolectores máx 3, con ociosos 29 % | recursos 30, nivel 1, edificios 0, ataques 0, bajas 4 | acciones (válidas/elegidas): 0.NoHacerNada 17/17; 1.ReclutarLenador 9/9; 12.AsignarRecolectores 5/5; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 3)...
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🩸 Caballero(Clone) recibe daño. Salud: 88
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: 64
+🩸 Caballero(Clone) recibe daño. Salud: 52
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: 40
+🩸 Caballero(Clone) recibe daño. Salud: 28
+🩸 Caballero(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: -8
+💀 Caballero(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: 64
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🩸 Caballero(Clone) recibe daño. Salud: 52
+🩸 Caballero(Clone) recibe daño. Salud: 40
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 28
+🩸 Caballero(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: -8
+💀 Caballero(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: -20
+💀 Caballero(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+[A2] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 64,2s
+[A2] ARENA | partida 2 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@64.2:ruina; | salud 0:2000;1:2000; | duracion 64.2
+AgenteRL [Area_2] VICTORIA | 63 pasos | recompensa 0,924 | inválidas 0 % | recolectores máx 1, con ociosos 10 % | recursos 20, nivel 1, edificios 0, ataques 32, bajas 8 | acciones (válidas/elegidas): 0.NoHacerNada 15/15; 2.ReclutarCaballero 9/9; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 32/32; 17.AsaltarRecolectoresEnemigos 5/5; 19.ProtegerRecolectores 1/1; | control población: unidades máx 10, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_2] RUINA | 63 pasos | recompensa -2,042 | inválidas 0 % | recolectores máx 3, con ociosos 13 % | recursos 40, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 47/47; 1.ReclutarLenador 8/8; 2.ReclutarCaballero 2/2; 12.AsignarRecolectores 6/6; | control población: unidades máx 4, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 2)...
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+Leñador(Clone) entrega 10 de Madera al castillo.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+[A0] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 33,7s
+[A0] ARENA | partida 4 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@33.7:ruina; | salud 1:1880;0:2000; | duracion 33.7
+AgenteRL [Area_0] VICTORIA | 33 pasos | recompensa 0,972 | inválidas 0 % | recolectores máx 1, con ociosos 15 % | recursos 10, nivel 1, edificios 0, ataques 16, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 7/7; 2.ReclutarCaballero 6/6; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 16/16; 17.AsaltarRecolectoresEnemigos 2/2; 18.DefenderBase 1/1; | control población: unidades máx 7, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_0] RUINA | 33 pasos | recompensa -2,066 | inválidas 0 % | recolectores máx 3, con ociosos 27 % | recursos 20, nivel 1, edificios 0, ataques 0, bajas 4 | acciones (válidas/elegidas): 0.NoHacerNada 19/19; 1.ReclutarLenador 9/9; 12.AsignarRecolectores 5/5; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 4)...
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+[A1] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 42,8s
+[A1] ARENA | partida 3 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@42.8:ruina; | salud 0:2000;1:2000; | duracion 42.8
+AgenteRL [Area_1] VICTORIA | 42 pasos | recompensa 0,922 | inválidas 0 % | recolectores máx 1, con ociosos 12 % | recursos 10, nivel 1, edificios 0, ataques 17, bajas 8 | acciones (válidas/elegidas): 0.NoHacerNada 9/9; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 17/17; 17.AsaltarRecolectoresEnemigos 7/7; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_1] RUINA | 42 pasos | recompensa -2,056 | inválidas 0 % | recolectores máx 3, con ociosos 19 % | recursos 20, nivel 1, edificios 0, ataques 0, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 29/29; 1.ReclutarLenador 8/8; 12.AsignarRecolectores 5/5; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 3)...
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+[A3] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 49,9s
+[A3] ARENA | partida 3 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@49.9:ruina; | salud 1:1844;0:2000; | duracion 49.9
+AgenteRL [Area_3] VICTORIA | 49 pasos | recompensa 0,961 | inválidas 0 % | recolectores máx 1, con ociosos 12 % | recursos 10, nivel 1, edificios 0, ataques 18, bajas 8 | acciones (válidas/elegidas): 0.NoHacerNada 13/13; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 2/2; 13.ReplegarRecolectores 1/1; 16.AtacarBaseEnemiga 18/18; 17.AsaltarRecolectoresEnemigos 7/7; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_3] RUINA | 49 pasos | recompensa -2,081 | inválidas 0 % | recolectores máx 3, con ociosos 27 % | recursos 40, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 31/31; 1.ReclutarLenador 12/12; 12.AsignarRecolectores 5/5; 13.ReplegarRecolectores 1/1; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 3)...
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+[A0] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 36,7s
+[A0] ARENA | partida 5 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@36.7:ruina; | salud 1:1904;0:2000; | duracion 36.7
+AgenteRL [Area_0] VICTORIA | 36 pasos | recompensa 0,966 | inválidas 0 % | recolectores máx 1, con ociosos 17 % | recursos 10, nivel 1, edificios 0, ataques 16, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 7/7; 2.ReclutarCaballero 6/6; 12.AsignarRecolectores 2/2; 13.ReplegarRecolectores 1/1; 16.AtacarBaseEnemiga 16/16; 17.AsaltarRecolectoresEnemigos 4/4; | control población: unidades máx 7, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_0] RUINA | 36 pasos | recompensa -2,068 | inválidas 0 % | recolectores máx 3, con ociosos 31 % | recursos 30, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 19/19; 1.ReclutarLenador 9/9; 12.AsignarRecolectores 6/6; 13.ReplegarRecolectores 2/2; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 5)...
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: 64
+🩸 Caballero(Clone) recibe daño. Salud: 52
+🩸 Caballero(Clone) recibe daño. Salud: 40
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: 88
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Caballero(Clone) recibe daño. Salud: 28
+🩸 Caballero(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: -8
+💀 Caballero(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: 64
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: 52
+🩸 Caballero(Clone) recibe daño. Salud: 40
+🩸 Caballero(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 64
+🩸 Caballero(Clone) recibe daño. Salud: -8
+💀 Caballero(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: -20
+💀 Caballero(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: -32
+💀 Caballero(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+Leñador(Clone) entrega 10 de Madera al castillo.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+Leñador(Clone) entrega 10 de Madera al castillo.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🩸 Caballero(Clone) recibe daño. Salud: 88
+[A3] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 42,9s
+[A3] ARENA | partida 4 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@42.9:ruina; | salud 1:1904;0:2000; | duracion 42.9
+AgenteRL [Area_3] VICTORIA | 42 pasos | recompensa 0,946 | inválidas 0 % | recolectores máx 1, con ociosos 12 % | recursos 10, nivel 1, edificios 0, ataques 19, bajas 8 | acciones (válidas/elegidas): 0.NoHacerNada 12/12; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 19/19; 17.AsaltarRecolectoresEnemigos 2/2; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_3] RUINA | 42 pasos | recompensa -2,076 | inválidas 0 % | recolectores máx 3, con ociosos 24 % | recursos 40, nivel 1, edificios 0, ataques 0, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 28/28; 1.ReclutarLenador 10/10; 12.AsignarRecolectores 4/4; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 4)...
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: 64
+🩸 Caballero(Clone) recibe daño. Salud: 52
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Caballero(Clone) recibe daño. Salud: 40
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Caballero(Clone) recibe daño. Salud: 28
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: -8
+💀 Caballero(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Caballero(Clone) recibe daño. Salud: 64
+🩸 Caballero(Clone) recibe daño. Salud: 52
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 52
+🩸 Caballero(Clone) recibe daño. Salud: 40
+🩸 Caballero(Clone) recibe daño. Salud: 28
+🩸 Caballero(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: 4
+[A1] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 52,1s
+[A1] ARENA | partida 4 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@52.1:ruina; | salud 0:2000;1:2000; | duracion 52.1
+AgenteRL [Area_1] VICTORIA | 51 pasos | recompensa 0,922 | inválidas 0 % | recolectores máx 1, con ociosos 10 % | recursos 10, nivel 1, edificios 0, ataques 25, bajas 8 | acciones (válidas/elegidas): 0.NoHacerNada 14/14; 2.ReclutarCaballero 9/9; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 25/25; 17.AsaltarRecolectoresEnemigos 2/2; | control población: unidades máx 10, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_1] RUINA | 51 pasos | recompensa -2,056 | inválidas 0 % | recolectores máx 3, con ociosos 14 % | recursos 20, nivel 1, edificios 0, ataques 0, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 33/33; 1.ReclutarLenador 6/6; 2.ReclutarCaballero 1/1; 12.AsignarRecolectores 6/6; 13.ReplegarRecolectores 1/1; 19.ProtegerRecolectores 4/4; | control población: unidades máx 4, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 4)...
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: -8
+💀 Caballero(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Caballero(Clone) recibe daño. Salud: 88
+🩸 Caballero(Clone) recibe daño. Salud: 40
+🩸 Caballero(Clone) recibe daño. Salud: 76
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 64
+🩸 Caballero(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Caballero(Clone) recibe daño. Salud: 52
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: 40
+🩸 Caballero(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Caballero(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: -32
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Caballero(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: 4
+🩸 Caballero(Clone) recibe daño. Salud: -8
+💀 Caballero(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+[A0] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 30,6s
+[A0] ARENA | partida 6 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@30.6:ruina; | salud 1:1940;0:2000; | duracion 30.6
+AgenteRL [Area_0] VICTORIA | 30 pasos | recompensa 0,957 | inválidas 0 % | recolectores máx 1, con ociosos 17 % | recursos 10, nivel 1, edificios 0, ataques 15, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 6/6; 2.ReclutarCaballero 6/6; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 15/15; 17.AsaltarRecolectoresEnemigos 2/2; | control población: unidades máx 7, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_0] RUINA | 30 pasos | recompensa -2,051 | inválidas 0 % | recolectores máx 2, con ociosos 30 % | recursos 20, nivel 1, edificios 0, ataques 0, bajas 4 | acciones (válidas/elegidas): 0.NoHacerNada 17/17; 1.ReclutarLenador 9/9; 12.AsignarRecolectores 4/4; | control población: unidades máx 2, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 6)...
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+[A2] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 74,5s
+[A2] ARENA | partida 3 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@74.5:ruina; | salud 0:2000;1:2000; | duracion 74.5
+AgenteRL [Area_2] VICTORIA | 73 pasos | recompensa 0,914 | inválidas 0 % | recolectores máx 1, con ociosos 7 % | recursos 20, nivel 1, edificios 0, ataques 41, bajas 9 | acciones (válidas/elegidas): 0.NoHacerNada 16/16; 2.ReclutarCaballero 9/9; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 41/41; 17.AsaltarRecolectoresEnemigos 6/6; | control población: unidades máx 10, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_2] RUINA | 73 pasos | recompensa -2,036 | inválidas 0 % | recolectores máx 3, con ociosos 11 % | recursos 70, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 51/51; 1.ReclutarLenador 8/8; 2.ReclutarCaballero 4/4; 12.AsignarRecolectores 7/7; 17.AsaltarRecolectoresEnemigos 1/1; 19.ProtegerRecolectores 2/2; | control población: unidades máx 4, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 3)...
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🔥 ¡Caballero(Clone) está asediando la Edificio_Aliado(Clone)! (-12 HP)
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+[A0] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 29,6s
+[A0] ARENA | partida 7 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@29.6:ruina; | salud 1:2000;0:2000; | duracion 29.6
+AgenteRL [Area_0] VICTORIA | 29 pasos | recompensa 0,942 | inválidas 0 % | recolectores máx 1, con ociosos 17 % | recursos 10, nivel 1, edificios 0, ataques 12, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 6/6; 2.ReclutarCaballero 6/6; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 12/12; 17.AsaltarRecolectoresEnemigos 4/4; | control población: unidades máx 7, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_0] RUINA | 29 pasos | recompensa -2,026 | inválidas 0 % | recolectores máx 2, con ociosos 31 % | recursos 20, nivel 1, edificios 0, ataques 0, bajas 3 | acciones (válidas/elegidas): 0.NoHacerNada 16/16; 1.ReclutarLenador 8/8; 12.AsignarRecolectores 4/4; 13.ReplegarRecolectores 1/1; | control población: unidades máx 2, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 7)...
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: -20
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+🩸 Leñador(Clone) recibe daño. Salud: 16
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+🩸 Leñador(Clone) recibe daño. Salud: 28
+[A3] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 47,9s
+[A3] ARENA | partida 5 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@47.9:ruina; | salud 1:1964;0:2000; | duracion 47.9
+AgenteRL [Area_3] VICTORIA | 47 pasos | recompensa 0,933 | inválidas 0 % | recolectores máx 1, con ociosos 4 % | recursos 20, nivel 1, edificios 0, ataques 20, bajas 8 | acciones (válidas/elegidas): 0.NoHacerNada 11/11; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 20/20; 17.AsaltarRecolectoresEnemigos 7/7; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_3] RUINA | 47 pasos | recompensa -2,057 | inválidas 0 % | recolectores máx 3, con ociosos 26 % | recursos 60, nivel 1, edificios 0, ataques 0, bajas 6 | acciones (válidas/elegidas): 0.NoHacerNada 29/29; 1.ReclutarLenador 12/12; 12.AsignarRecolectores 6/6; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 5)...
+🩸 Leñador(Clone) recibe daño. Salud: 16
+Leñador(Clone) entrega 10 de Madera al castillo.
+🩸 Leñador(Clone) recibe daño. Salud: 4
+🩸 Leñador(Clone) recibe daño. Salud: -8
+💀 Leñador(Clone) ha caído en combate.
+[A1] ARENA eliminado equipo 1 (SAC_s1) por ruina a los 48,9s
+[A1] ARENA | partida 5 | bandos agente,agente | etiquetas PPO_s3,SAC_s1 | ganador 0 (PPO_s3) | eliminados 1@48.9:ruina; | salud 0:2000;1:2000; | duracion 48.9
+AgenteRL [Area_1] VICTORIA | 48 pasos | recompensa 0,914 | inválidas 0 % | recolectores máx 1, con ociosos 10 % | recursos 20, nivel 1, edificios 0, ataques 23, bajas 9 | acciones (válidas/elegidas): 0.NoHacerNada 10/10; 2.ReclutarCaballero 8/8; 12.AsignarRecolectores 1/1; 16.AtacarBaseEnemiga 23/23; 17.AsaltarRecolectoresEnemigos 5/5; 18.DefenderBase 1/1; | control población: unidades máx 9, desfase 0 | equipo 0 (PPO_s3)
+AgenteRL [Area_1] RUINA | 48 pasos | recompensa -2,046 | inválidas 0 % | recolectores máx 3, con ociosos 25 % | recursos 20, nivel 1, edificios 0, ataques 0, bajas 5 | acciones (válidas/elegidas): 0.NoHacerNada 28/28; 1.ReclutarLenador 8/8; 12.AsignarRecolectores 8/8; 13.ReplegarRecolectores 4/4; | control población: unidades máx 3, desfase 0 | equipo 1 (SAC_s1)
+GestorPartida: reiniciando partida (episodio 5)...
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+Leñador(Clone) entrega 10 de Madera al castillo.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.

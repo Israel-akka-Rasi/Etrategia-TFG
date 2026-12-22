@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "time_scale": 20.0,
+  "capture_frame_rate": 300,
+  "partidas": {
+    "1v1": 20,
+    "1vN": 12,
+    "todos": 12
+  },
+  "epsilon_dqn": 0.05,
+  "ppo_determinista": false,
+  "ejecutable": "e556bdc6239a547d794ccea4a6ce59b4",
+  "participantes": {
+    "IA": {
+      "tipo": "ia",
+      "modelo": null,
+      "huella": null
+    },
+    "PPO_s1": {
+      "tipo": "ppo",
+      "modelo": "results/ppo_v9_seed1/AgenteRTS.onnx",
+      "huella": "6354902d0f6dafed6142b8e8483af9ab"
+    },
+    "PPO_s2": {
+      "tipo": "ppo",
+      "modelo": "results/ppo_v9_seed2/AgenteRTS.onnx",
+      "huella": "99e4ed36e3526ee039158ea4168c04e3"
+    },
+    "PPO_s3": {
+      "tipo": "ppo",
+      "modelo": "results/ppo_v9_seed3/AgenteRTS.onnx",
+      "huella": "3a5c6ef924e461347dcdb5acda504537"
+    },
+    "nDQN_s1": {
+      "tipo": "dqn",
+      "modelo": "results/ndqn_v9_seed1/dqn_final.pt",
+      "huella": "d085d9d1a91bcb63b54f95e2a967bbc1"
+    },
+    "nDQN_s2": {
+      "tipo": "dqn",
+      "modelo": "results/ndqn_v9_seed2/dqn_final.pt",
+      "huella": "8df232a819e19c5f36a397201f4d9ffc"
+    },
+    "nDQN_s3": {
+      "tipo": "dqn",
+      "modelo": "results/ndqn_v9_seed3/dqn_final.pt",
+      "huella": "dd9d111c017321e88ea54e474a646f1f"
+    },
+    "PPOsp_s1": {
+      "tipo": "ppo",
+      "modelo": "results/ppo_sp_v9_seed1/AgenteRTS.onnx",
+      "huella": "75c824a72f7a8f980cd4d2c5f61a4da6"
+    },
+    "PPOsp_s2": {
+      "tipo": "ppo",
+      "modelo": "results/ppo_sp_v9_seed2/AgenteRTS.onnx",
+      "huella": "326cf6b6d59a88244901ff65666f2d89"
+    },
+    "PPOsp_s3": {
+      "tipo": "ppo",
+      "modelo": "results/ppo_sp_v9_seed3/AgenteRTS.onnx",
+      "huella": "7f599b119b95cde114d9ded0649161d3"
+    },
+    "SAC_s1": {
+      "tipo": "sac",
+      "modelo": "results/sac_v9_seed1/AgenteRTS.onnx",
+      "huella": "82f3d11ff77699ce53fbe9fad5344479"
+    },
+    "SAC_s2": {
+      "tipo": "sac",
+      "modelo": "results/sac_v9_seed2/AgenteRTS.onnx",
+      "huella": "90b4c3d95e9ef6cc63199374b7459581"
+    },
+    "SAC_s3": {
+      "tipo": "sac",
+      "modelo": "results/sac_v9_seed3/AgenteRTS.onnx",
+      "huella": "bb5798564fb997c33066668758db1552"
+    },
+    "A2C_s1": {
+      "tipo": "onnx",
+      "modelo": "results/a2c_v9_seed1/AgenteRTS.onnx",
+      "huella": "500b725bf556266e9075c83957791e17"
+    },
+    "A2C_s2": {
+      "tipo": "onnx",
+      "modelo": "results/a2c_v9_seed2/AgenteRTS.onnx",
+      "huella": "162b9a5a98a765ecced427b8089ea70b"
+    },
+    "A2C_s3": {
+      "tipo": "onnx",
+      "modelo": "results/a2c_v9_seed3/AgenteRTS.onnx",
+      "huella": "0c0c35320dcbd8579bcccc250bc4d087"
+    },
+    "ES_s1": {
+      "tipo": "onnx",
+      "modelo": "results/es_v9_seed1/AgenteRTS.onnx",
+      "huella": "bac8d7f3d276a53e75dd43943520daf6"
+    },
+    "ES_s2": {
+      "tipo": "onnx",
+      "modelo": "results/es_v9_seed2/AgenteRTS.onnx",
+      "huella": "14696d94e67d971689bb38d980656a24"
+    },
+    "ES_s3": {
+      "tipo": "onnx",
+      "modelo": "results/es_v9_seed3/AgenteRTS.onnx",
+      "huella": "a12c6b6d6c3d3f4af09d6c633cb8314f"
+    }
+  }
+}

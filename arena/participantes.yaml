@@ -1,0 +1,87 @@
+# Participantes del torneo. Rutas relativas a la carpeta del proyecto (desde
+# donde se lanza arena.py). Nombres: solo letras, números, _ y - (sin espacios).
+# La familia se deduce del nombre: lo que va antes de "_s<semilla>" (PPO_s2 -> PPO).
+#
+# tipo: ia         -> la IA programada (la controla Unity)
+#       aleatorio  -> acciones válidas al azar (referencia mínima)
+#       ppo / sac / onnx -> modelo .onnx con el formato de ML-Agents (PPO, SAC,
+#                     A2C y neuroevolución). El protocolo usa la salida
+#                     discrete_actions: PPO, SAC y A2C muestrean de su política;
+#                     la neuroevolución elige siempre la mejor acción, porque sus
+#                     dos salidas son la acción más probable (así se evolucionó).
+#       dqn        -> red Q de los scripts DQN_*.py (.pt), con epsilon 0,05
+#
+# Clasificatorio (28/11): IA, PPO v9 y DQN de n pasos (ya jugado).
+# Torneo final (diciembre): se añaden los algoritmos de la fase C. El árbitro
+# solo juega los enfrentamientos que faltan.
+# DQN estándar y Double DQN quedan fuera (no aprendieron a ganar a la IA).
+
+participantes:
+  - nombre: IA
+    tipo: ia
+
+  # PPO v9 (contra la IA)
+  - nombre: PPO_s1
+    tipo: ppo
+    modelo: results/ppo_v9_seed1/AgenteRTS.onnx
+  - nombre: PPO_s2
+    tipo: ppo
+    modelo: results/ppo_v9_seed2/AgenteRTS.onnx
+  - nombre: PPO_s3
+    tipo: ppo
+    modelo: results/ppo_v9_seed3/AgenteRTS.onnx
+
+  # DQN de n pasos (n = 10, contra la IA)
+  - nombre: nDQN_s1
+    tipo: dqn
+    modelo: results/ndqn_v9_seed1/dqn_final.pt
+  - nombre: nDQN_s2
+    tipo: dqn
+    modelo: results/ndqn_v9_seed2/dqn_final.pt
+  - nombre: nDQN_s3
+    tipo: dqn
+    modelo: results/ndqn_v9_seed3/dqn_final.pt
+
+  # PPO con self-play (contra sí mismo)
+  - nombre: PPOsp_s1
+    tipo: ppo
+    modelo: results/ppo_sp_v9_seed1/AgenteRTS.onnx
+  - nombre: PPOsp_s2
+    tipo: ppo
+    modelo: results/ppo_sp_v9_seed2/AgenteRTS.onnx
+  - nombre: PPOsp_s3
+    tipo: ppo
+    modelo: results/ppo_sp_v9_seed3/AgenteRTS.onnx
+
+  # SAC discreto (contra la IA)
+  - nombre: SAC_s1
+    tipo: sac
+    modelo: results/sac_v9_seed1/AgenteRTS.onnx
+  - nombre: SAC_s2
+    tipo: sac
+    modelo: results/sac_v9_seed2/AgenteRTS.onnx
+  - nombre: SAC_s3
+    tipo: sac
+    modelo: results/sac_v9_seed3/AgenteRTS.onnx
+
+  # A2C (contra la IA, a2c_rts.py)
+  - nombre: A2C_s1
+    tipo: onnx
+    modelo: results/a2c_v9_seed1/AgenteRTS.onnx
+  - nombre: A2C_s2
+    tipo: onnx
+    modelo: results/a2c_v9_seed2/AgenteRTS.onnx
+  - nombre: A2C_s3
+    tipo: onnx
+    modelo: results/a2c_v9_seed3/AgenteRTS.onnx
+
+  # Neuroevolución, OpenAI-ES (contra la IA, neuroevolucion_rts.py)
+  - nombre: ES_s1
+    tipo: onnx
+    modelo: results/es_v9_seed1/AgenteRTS.onnx
+  - nombre: ES_s2
+    tipo: onnx
+    modelo: results/es_v9_seed2/AgenteRTS.onnx
+  - nombre: ES_s3
+    tipo: onnx
+    modelo: results/es_v9_seed3/AgenteRTS.onnx

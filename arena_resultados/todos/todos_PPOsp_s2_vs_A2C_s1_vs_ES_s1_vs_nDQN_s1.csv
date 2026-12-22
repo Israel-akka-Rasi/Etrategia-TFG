@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T11:34:50;3;1;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;1;A2C_s1;0@114.2:ruina|3@276.4:ruina|2@332.1:castillo|;2:0|1:2000|0:2000|3:1268|;332.1
+2026-12-04T11:35:17;0;1;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;3;nDQN_s1;1@307.0:ruina|2@407.0:castillo|0@437.9:castillo|;2:0|1:1988|3:2000|0:0|;437.9
+2026-12-04T11:35:38;3;2;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;1;A2C_s1;2@88.7:ruina|0@131.5:ruina|3@190.5:castillo|;2:2000|1:2000|0:1520|3:0|;190.5
+2026-12-04T11:35:57;2;1;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;-1;EMPATE;1@246.8:ruina|0@333.8:castillo|;0:0|2:20|1:1868|3:2000|;600.0
+2026-12-04T11:35:57;1;1;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;-1;EMPATE;0@181.5:ruina|2@426.7:castillo|;2:0|3:2000|0:2000|1:2000|;600.0
+2026-12-04T11:36:32;3;3;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;3;nDQN_s1;0@67.3:ruina|2@108.5:castillo|1@225.3:castillo|;2:0|1:0|0:1964|3:1508|;225.3
+2026-12-04T11:36:40;0;2;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;3;nDQN_s1;1@91.7:ruina|2@265.2:castillo|0@342.5:castillo|;2:0|1:2000|3:1760|0:0|;342.5
+2026-12-04T11:36:59;2;2;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;3;nDQN_s1;1@144.8:ruina|2@201.9:ruina|0@250.9:castillo|;0:0|2:1880|1:2000|3:2000|;250.9
+2026-12-04T11:37:27;3;4;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;1;A2C_s1;3@137.7:ruina|2@174.4:ruina|0@229.1:castillo|;2:1916|1:2000|0:0|3:2000|;229.1
+2026-12-04T11:37:56;0;3;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;3;nDQN_s1;2@64.2:ruina|1@72.4:ruina|0@307.0:ruina|;2:1976|1:1532|3:2000|0:1952|;307.0
+2026-12-04T11:38:26;1;2;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;-1;EMPATE;2@503.5:castillo|;2:0|3:2000|0:2000|1:2000|;600.0
+2026-12-04T11:38:35;3;5;agente,agente,agente,agente;PPOsp_s2,A2C_s1,ES_s1,nDQN_s1;1;A2C_s1;0@113.2:ruina|3@229.5:ruina|2@261.7:castillo|;2:0|1:2000|0:1976|3:644|;261.7

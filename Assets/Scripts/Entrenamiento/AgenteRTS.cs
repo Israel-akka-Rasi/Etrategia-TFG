@@ -2,6 +2,7 @@ using UnityEngine;
 using Unity.MLAgents;
 using Unity.MLAgents.Actuators;
 using Unity.MLAgents.Sensors;
+using Unity.MLAgents.Policies;
 
 // ============================================================================
 // AGENTE DE APRENDIZAJE POR REFUERZO
@@ -10,10 +11,17 @@ using Unity.MLAgents.Sensors;
 // que además funciona sin ML-Agents y se validó por separado. Así el algoritmo
 // de aprendizaje es intercambiable sin tocar el juego.
 //
-//   OnEpisodeBegin    -> reinicia la partida
+//   OnEpisodeBegin    -> empieza la partida
 //   CollectObservations -> entrega el vector de estado
 //   WriteDiscreteActionMask -> bloquea las acciones imposibles en este momento
 //   OnActionReceived  -> ejecuta la macroacción y cobra la recompensa
+//   CerrarPartida / EmpezarPartida -> los llama el GestorPartida al terminar
+//
+// FIN DE PARTIDA: lo decide el GestorPartida, no el agente. Cuando la partida
+// acaba, el gestor cierra el episodio de TODOS los agentes del área a la vez y
+// reinicia el área una sola vez. Con un único agente (contra la IA) el
+// resultado es el mismo que antes; con dos o más (arena, self-play) es la única
+// forma de que todos vean el final antes del reinicio.
 //
 // CONFIGURACIÓN en Behavior Parameters (componente que acompaña a este):
 //   Vector Observation > Space Size .......... 22
@@ -48,6 +56,7 @@ public class AgenteRTS : Agent
     private float temporizador;
     private bool episodioListo = false;
     private bool primerEpisodio = true;
+    private bool cerrandoPorGestor = false; // EndEpisode pedido por el GestorPartida
 
     // Claves de TensorBoard, calculadas una sola vez
     private static string[] nombresAcciones;
@@ -61,6 +70,11 @@ public class AgenteRTS : Agent
 
     void LocalizarEntorno()
     {
+        if (entorno != null) return;
+
+        // Primero el del propio objeto: con varios bandos de agente, cada uno
+        // tiene el suyo (AreaPartida clona el objeto completo)
+        entorno = GetComponent<EntornoRL>();
         if (entorno != null) return;
 
         AreaPartida area = AreaPartida.Resolver(this);
@@ -79,14 +93,74 @@ public class AgenteRTS : Agent
         LocalizarEntorno();
         if (entorno == null) return;
 
+        temporizador = 0f;
+
         // El PRIMER episodio no se reinicia: la escena acaba de cargarse y el
         // mapa todavía se está generando. Reiniciar aquí pillaría al juego a
-        // medio construir. A partir del segundo sí, porque venimos de EndEpisode.
-        if (primerEpisodio) primerEpisodio = false;
-        else entorno.ReiniciarEpisodio();
+        // medio construir.
+        if (primerEpisodio)
+        {
+            primerEpisodio = false;
+            episodioListo = true;
+            return;
+        }
 
+        // Fin de partida normal: el GestorPartida reinicia el área y después
+        // llama a EmpezarPartida de todos los agentes.
+        if (cerrandoPorGestor)
+        {
+            episodioListo = false;
+            return;
+        }
+
+        // Reinicio pedido desde fuera (ML-Agents reinicia el entorno): se
+        // reinicia el área (una vez aunque haya varios agentes) y se empieza.
+        entorno.ReiniciarEpisodio();
+        episodioListo = true;
+    }
+
+    // ------------------------------------------------------------------
+    // CIERRE Y COMIENZO COORDINADOS (los llama el GestorPartida)
+    // ------------------------------------------------------------------
+    public void CerrarPartida()
+    {
+        LocalizarEntorno();
+        if (entorno == null) return;
+
+        // Recompensa pendiente, incluida la final (victoria, derrota o empate):
+        // el resultado sigue anotado en el gestor hasta el reinicio.
+        AddReward(entorno.ConsumirRecompensa());
+        PublicarEstadisticas();
+
+        episodioListo = false;
+        cerrandoPorGestor = true;
+        EndEpisode(); // llama a OnEpisodeBegin, que esta vez no reinicia nada
+        cerrandoPorGestor = false;
+    }
+
+    public void EmpezarPartida()
+    {
+        LocalizarEntorno();
+        if (entorno == null) return;
+
+        entorno.PrepararEpisodio();
         temporizador = 0f;
         episodioListo = true;
+    }
+
+    // Asigna un bando a un objeto de agente (EntornoRL + Behavior Parameters).
+    // Lo usa AreaPartida al preparar los bandos, con el objeto desactivado.
+    // El Team Id distinto por bando es lo que necesita el self-play de ML-Agents.
+    public static void ConfigurarEquipo(GameObject objeto, int equipo)
+    {
+        EntornoRL e = objeto.GetComponent<EntornoRL>();
+        if (e != null) e.equipoAgente = equipo;
+
+        BehaviorParameters parametros = objeto.GetComponent<BehaviorParameters>();
+        if (parametros != null) parametros.TeamId = equipo;
+
+        AgenteRTS a = objeto.GetComponent<AgenteRTS>();
+        if (a != null && e != null) a.entorno = e;
     }
 
     // ------------------------------------------------------------------
@@ -130,23 +204,27 @@ public class AgenteRTS : Agent
     // ------------------------------------------------------------------
     public override void OnActionReceived(ActionBuffers acciones)
     {
-        if (entorno == null) return;
+        if (entorno == null || !episodioListo) return;
 
         int accion = acciones.DiscreteActions[0];
         entorno.EjecutarAccion(accion);
 
         // La recompensa la calcula el entorno por diferencia respecto al paso
-        // anterior, e incluye la de victoria o derrota cuando corresponde.
+        // anterior. La final (victoria, derrota, empate) la cobra en CerrarPartida.
         AddReward(entorno.ConsumirRecompensa());
 
-        if (entorno.PartidaTerminada())
-        {
-            // Antes de cerrar, publicamos cómo ha ido la partida. Hay que hacerlo
-            // aquí: al terminar el episodio se reinicia y el resultado se pierde.
-            PublicarEstadisticas();
+        // ¿Se ha arruinado? Entonces su bando queda eliminado; si con eso la
+        // partida termina, el gestor cierra los episodios (también este).
+        entorno.ComprobarEliminacion();
 
+        // Red de seguridad: sin GestorPartida en el área, el agente cierra solo
+        AreaPartida area = entorno.MiArea();
+        bool hayGestor = area != null && area.Gestor() != null;
+        if (!hayGestor && episodioListo && entorno.PartidaTerminada())
+        {
+            PublicarEstadisticas();
             episodioListo = false;
-            EndEpisode(); // esto disparará OnEpisodeBegin()
+            EndEpisode();
         }
     }
 
@@ -243,6 +321,7 @@ public class AgenteRTS : Agent
             }
         }
         sb.Append($" | control población: unidades máx {r.unidadesMax}, desfase {r.desfasePoblacionMax}");
+        if (ConfigArena.Personalizada) sb.Append($" | equipo {r.equipo} ({ConfigArena.Etiqueta(r.equipo)})");
         return sb.ToString();
     }
 
@@ -279,6 +358,10 @@ public class AgenteRTS : Agent
     void FixedUpdate()
     {
         if (!episodioListo || entorno == null) return;
+
+        // Bando eliminado en un todos contra todos: espera sin decidir hasta
+        // que termine la partida
+        if (entorno.Eliminado()) return;
 
         temporizador += Time.fixedDeltaTime;
         if (temporizador < segundosEntreDecisiones) return;

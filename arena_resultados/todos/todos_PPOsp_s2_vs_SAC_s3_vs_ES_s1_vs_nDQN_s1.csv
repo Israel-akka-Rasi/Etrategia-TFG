@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T11:21:37;0;1;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;1@232.1:castillo|2@276.3:castillo|0@277.1:castillo|;2:0|1:0|3:2000|0:0|;277.1
+2026-12-04T11:21:48;2;1;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;1@145.8:ruina|2@290.1:castillo|0@314.3:castillo|;0:0|2:0|1:2000|3:2000|;314.3
+2026-12-04T11:23:11;1;1;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;-1;EMPATE;0@571.2:ruina|;2:188|3:2000|0:2000|1:2000|;600.0
+2026-12-04T11:23:11;3;1;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;-1;EMPATE;0@476.4:ruina|2@520.2:ruina|;2:1832|1:1604|0:2000|3:1760|;600.0
+2026-12-04T11:23:23;2;2;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;2@319.7:castillo|1@328.4:ruina|0@336.9:castillo|;0:0|2:0|1:1184|3:2000|;336.9
+2026-12-04T11:24:08;0;2;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;1@103.0:ruina|0@324.1:castillo|2@557.0:castillo|;2:0|1:1976|3:2000|0:0|;557.0
+2026-12-04T11:24:36;3;2;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;0@147.9:ruina|1@290.7:ruina|2@345.7:ruina|;2:920|1:2000|0:2000|3:1592|;345.7
+2026-12-04T11:25:17;2;3;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;1@362.1:ruina|2@371.0:castillo|0@441.6:castillo|;0:0|2:0|1:1340|3:2000|;441.6
+2026-12-04T11:25:32;0;3;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;1@205.0:ruina|2@260.1:castillo|0@312.3:castillo|;2:0|1:1400|3:2000|0:0|;312.3
+2026-12-04T11:25:49;1;2;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;-1;EMPATE;1@394.8:ruina|2@441.5:castillo|;2:0|3:2000|0:2000|1:2000|;600.0
+2026-12-04T11:26:38;3;3;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;0@327.4:ruina|2@377.4:castillo|1@456.2:castillo|;2:0|1:0|0:2000|3:1340|;456.2
+2026-12-04T11:27:09;0;4;agente,agente,agente,agente;PPOsp_s2,SAC_s3,ES_s1,nDQN_s1;3;nDQN_s1;1@85.7:ruina|2@239.9:castillo|0@371.3:ruina|;2:0|1:2000|3:1916|0:1520|;371.3

@@ -161,6 +161,12 @@ public class Combate : MonoBehaviour
 
     void LimpiarObjetivos()
     {
+        // Castillo de un bando ya eliminado (todos contra todos): deja de ser
+        // objetivo. Sin esto, el ejército seguiría golpeando un castillo caído.
+        if (objetivoFinal != null && EsCastilloEliminado(objetivoFinal)) objetivoFinal = null;
+        if (objetivoOrdenado != null && EsCastilloEliminado(objetivoOrdenado)) objetivoOrdenado = null;
+        if (objetivo != null && EsCastilloEliminado(objetivo)) CambiarObjetivo(null);
+
         if (objetivo != null && !objetivo.gameObject.activeInHierarchy) CambiarObjetivo(null);
         if (objetivoOrdenado != null && !objetivoOrdenado.gameObject.activeInHierarchy) objetivoOrdenado = null;
 
@@ -234,6 +240,12 @@ public class Combate : MonoBehaviour
     // ========================================================================
     bool EsTropa(Transform t) { return t != null && t.GetComponent<Tropa>() != null; }
 
+    bool EsCastilloEliminado(Transform t)
+    {
+        BaseMilitar b = t.GetComponent<BaseMilitar>();
+        return b != null && b.Eliminada;
+    }
+
     float Distancia(Transform t) { return Vector3.Distance(transform.position, t.position); }
 
     bool EnVision(Transform t) { return t != null && Distancia(t) <= radioVision; }
@@ -275,7 +287,7 @@ public class Combate : MonoBehaviour
         foreach (Collider col in detectados)
         {
             BaseMilitar b = col.GetComponent<BaseMilitar>();
-            if (b != null && b.equipo != miTropa.equipo) return b.transform;
+            if (b != null && b.equipo != miTropa.equipo && !b.Eliminada) return b.transform;
         }
         return null;
     }

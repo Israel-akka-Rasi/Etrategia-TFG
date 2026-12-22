@@ -1,0 +1,13 @@
+﻿fecha;area;partida;bandos;etiquetas;ganador;ganador_etiqueta;eliminados;salud;duracion
+2026-12-04T03:04:22;1;1;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;0@47.9:ruina|1@119.4:castillo|;2:2000|0:1976|1:0|;119.4
+2026-12-04T03:04:25;2;1;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;1@49.9:ruina|0@137.7:ruina|;0:1568|2:2000|1:1940|;137.7
+2026-12-04T03:04:27;3;1;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;0@50.9:ruina|1@145.8:ruina|;2:2000|1:2000|0:2000|;145.8
+2026-12-04T03:04:44;1;2;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;0@70.3:ruina|1@133.6:ruina|;2:2000|0:1988|1:1220|;133.6
+2026-12-04T03:04:46;2;2;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;1@37.7:ruina|0@131.4:castillo|;0:0|2:1664|1:2000|;131.4
+2026-12-04T03:04:58;0;1;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;1@44.9:ruina|0@343.1:castillo|;2:2000|1:2000|0:0|;343.1
+2026-12-04T03:05:04;2;3;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;1@43.8:ruina|0@110.1:ruina|;0:1820|2:2000|1:2000|;110.1
+2026-12-04T03:05:05;1;3;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;0@61.2:ruina|1@129.7:castillo|;2:2000|0:1988|1:0|;129.7
+2026-12-04T03:05:16;3;2;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;0@84.7:ruina|1@305.0:castillo|;2:2000|1:0|0:2000|;305.0
+2026-12-04T03:05:42;1;4;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;0@82.6:ruina|1@207.6:castillo|;2:2000|0:1988|1:0|;207.6
+2026-12-04T03:05:48;0;2;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;1@58.1:ruina|0@280.1:castillo|;2:2000|1:2000|0:0|;280.1
+2026-12-04T03:05:54;2;4;agente,agente,agente;SAC_s3,SAC_s3,A2C_s1;2;A2C_s1;1@217.3:ruina|0@278.5:ruina|;0:2000|2:2000|1:2000|;278.5

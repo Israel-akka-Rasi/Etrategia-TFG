@@ -289,6 +289,17 @@ public class IAEnemiga : MonoBehaviour
         Invoke("SpawnInicial", 1f);
     }
 
+    // Para por completo al comandante (su bando ha sido eliminado en una
+    // partida de más de dos bandos). ReiniciarComandante lo vuelve a arrancar.
+    public void Detener()
+    {
+        CancelInvoke();
+        defendiendoAhora = false;
+        enFormacion = false;
+        cargando = false;
+        LogIA("IAEnemiga: mi bando ha sido eliminado, me detengo hasta la próxima partida.");
+    }
+
     void SpawnInicial()
     {
         for (int i = 0; i < 2; i++)

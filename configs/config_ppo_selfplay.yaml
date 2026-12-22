@@ -1,0 +1,51 @@
+# PPO con self-play (ML-Agents 1.1). Fase C del torneo.
+#
+# Es config_ppo_gamma998.yaml (la de PPO v9) sin tocar nada, más el bloque self_play.
+# Lo único que cambia respecto a PPO v9 es el rival: en vez de la IA programada,
+# copias de sí mismo. Se lanza con "--env-args -bandos agente,agente": en cada área
+# juegan dos agentes (equipos 0 y 1) y el mapa es el mismo que en v9.
+#
+# La recompensa es la misma que en v9 (el empate vale lo mismo que la derrota).
+# Consecuencia menor: el Elo que muestra TensorBoard cuenta los empates como
+# derrotas. Es solo orientativo; el Elo bueno es el del torneo (arena.py).
+
+behaviors:
+  AgenteRTS:
+    trainer_type: ppo
+
+    hyperparameters:
+      batch_size: 256
+      buffer_size: 4096
+      learning_rate: 0.0003
+      learning_rate_schedule: linear
+      beta: 0.01
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+
+    network_settings:
+      hidden_units: 128
+      num_layers: 2
+      normalize: true
+
+    reward_signals:
+      extrinsic:
+        gamma: 0.998
+        strength: 1.0
+
+    # Pasos del equipo que aprende (las decisiones del rival fantasma no cuentan),
+    # así que el presupuesto de experiencia es el mismo que el de PPO v9.
+    max_steps: 500000
+    time_horizon: 128
+    summary_freq: 10000
+
+    keep_checkpoints: 5
+    checkpoint_interval: 50000
+
+    self_play:
+      save_steps: 20000        # cada 20.000 pasos se guarda una copia de la política
+      team_change: 100000      # cada 100.000 pasos aprende el otro bando (5 cambios: los dos lados del mapa)
+      swap_steps: 10000        # cada 10.000 pasos se cambia de rival
+      window: 10               # rivales posibles: las 10 últimas copias (los últimos 200.000 pasos)
+      play_against_latest_model_ratio: 0.5   # la mitad de las partidas, contra la versión actual
+      initial_elo: 1200.0
